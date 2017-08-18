@@ -1,0 +1,57 @@
+Here we'll be collecting assets to be used with AAU. If you want to add some  of yours - feel free to post in [/aa2g/](https://boards.4chan.org/vg/aa2g)
+
+## Sets
+ (prepend `!` to enable, remove it to disable)
+* [Blank clothing screen UI for poser](https://mega.nz/#F!FUVkVACa!8crilnzzgKFHPO7-vRonqA)
+  - extract in your AA2_PLAY\data\sets
+
+* [POV shota faces fix](https://mega.nz/#F!lIc0HYJR!pjOHPG0YZz9zyvrAU0lK2A)
+  - without it any male faces based on face1(shota face) won't disappear properly when you go into the POV mode.
+  - extract in your AA2_MAKE\data\sets
+  - is already a part of HEXAOC v3.5
+
+* [Play Poses Crash fix](https://mega.nz/#F!xJ90lJZb!Z3EmbIMix3uCHYNgEak7IQ)
+  - There are a few poses in the main game that freeze the game if you cycle through them with the poser. This fixes that.
+  - extract in your AA2_PLAY\data\sets
+
+## Props
+Props porting guide can be found [here](http://imgur.com/0QRQhfU)
+
+* [Props Skeletons](https://mega.nz/#F!1Ul01QTK!7XZhSSX3j-XEYUTmEnzAfQ)
+  - Skeletons used by the poser. You have to manually add your props to see them ingame.
+  - This set is to be used as a base for other props sets.
+  - extract in your AA2_MAKE\data\sets
+
+* [Props: USA Guns](https://mega.nz/#F!UIEFQI6a!KwMx_bWVFSEs71znVpF7Jw)
+  - Contains an assortment of WW2 guns used by the USA.
+  - extract in your AA2_MAKE\data\sets
+
+* [Props: Double dildo](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA)
+  - Contains a double dildo.
+  - extract in your AA2_MAKE\data\sets
+
+* [Props: Food Stuffs](https://mega.nz/#F!JrYWGbzQ!5iXWDVlsXALMU8rgSo4f1w)
+  - Contains various food items.
+  - extract in your AA2_MAKE\data\sets
+
+* [Props: Lewd Set Vol1](https://mega.nz/#!q143TAIR!_34N8JKEjw7HGMkw-8U1vdzcxeA7ng11GFWH8aWH9Z8)
+  - This set contains:        
+    - pink buttplug (inserted, following animation)
+    - pink buttplug (free, standard prop)
+    - plain band-aid (applied <you know where>, following animation)
+    - plain band-aid (free, standard prop)
+    - Japanese lube bottle (free, standard prop)
+  - extract in your AA2_MAKE\data\sets
+
+* [Props: Male Genital Penis for Females](https://mega.nz/#F!dUk1ERSK!jUqqrEw2S6-mKKxsy1kpwA)
+  - port of the male penis to be used in the AAU Poser or as override for futas
+  - uses the dick controls and has bones that can be moved and shaped however you want
+  - extract in your AA2_MAKE\data\sets
+
+* [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA!JEVgTZQS)
+  - An anon is upkeeping an All-In-One props collection with fixes where appropriate. Same instructions as always.
+
+## Overrides
+(extract these in your AA2_MAKE\data\override)
+* [Horns Mega Pack by 2chan anonymous](https://mega.nz/#!AJFRGQRL!QquYJepWNzJ0q_G3N7xc16w8gGNThNY3H3kw-SJkl9E)
+* [Thicker Thighs and Ass bodies (obsoleted by Body Sliders)](https://mega.nz/#F!dIFVAaSJ!PdvAjWMVg232JZ1BTGJzJQ) 

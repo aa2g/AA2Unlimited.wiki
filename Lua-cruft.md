@@ -1,8 +1,10 @@
 ### Naming conventions 
 
-pure lua apis are ```underscoe_lowercase```, where's win32 and AAU C++ apis exported to Lua are `CamelCase`, possibly with `g_HungarianNotation`.
+Pure lua apis are ```underscoe_lowercase```, where's win32 and AAU C++ apis
+exported to Lua are `CamelCase`, possibly with `g_HungarianNotation`.
 
-This both to avoid renaming madness (Lua world is lowercase, C++ world is hungarian camel) and to make it clearly visible what comes from where.
+This both to avoid renaming madness (Lua world is lowercase, C++ world is
+hungarian camel) and to make it clearly visible what comes from where.
 ## Script template
 
 General template for scripts (in the Script tab) is as follows:

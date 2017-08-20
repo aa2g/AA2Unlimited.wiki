@@ -14,12 +14,23 @@ General template for scripts (in the Script tab) is as follows:
 local _M = {}
 
 -- optional
+local options = {
+	-- name, default, settings dialog format
+	{"var1", 0, "Enable var1: %b"},
+	{"var2", 1, "Enable var2: %b"},
+}
+
+-- optional
 function on.eventname(eventarg,arg2,argN...)
+   if options.var1 == 1 then
+         ... do something if var1 is enabled...
+   end
    return eventarg
 end
 
 -- mandatory
 function _M:load()
+   mod_load_config(self, options)
    ... things to do on load...
 end
 
@@ -30,13 +41,14 @@ end
 
 -- optional
 function _M:config()
+    mod_edit_config(self, options, "Script settings window title")
     ...things to do when settings button is hit...
 end
 
 return _M
 ```
 
-## High level APIs
+## Script event APIs
 
 In top level block of scripts, you put event handlers like so:
 
@@ -72,6 +84,11 @@ on.ui_event(state)
 TODO: This is all undocumented - typically, arguments directly map C++ types, so grep AAU source_code for [LUA_EVENT](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT&type=) - events where return value matters to C++, and [LUA_EVENT_NORET](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT_RET&type=) - where return value is ignored (but passed parameters can be still often mutated by lua).
 
 Then you go see the classes passed as arguments and check their [bindLua()](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=bindLua&type=) to figure out which fields and methods are proxied to Lua.
+
+#### Script config
+
+`mod_load_config(modobj,options)` and `mod_edit_config(modobj,opotions,wintitle)` are provided for convenience.
+The options table initially lists subtables with configurable options from which [IupParam](https://webserver2.tecgraf.puc-rio.br/iup/en/dlg/iupgetparam.html) is constructed by `mod_edit_config()` when you hit 'Settings' in script tab. In turn, these variable names are hooked to the table (via metatable) which points it directly to script's config object. Meaning if you modify any value in there (fe `options.var1 = 0`), calling `Config.save()` is enough.
 
 ## The low level stuff
 Anything which takes 'addr' as first argument can be prefixed with `g_`, in which case addr is relative to game exe base.

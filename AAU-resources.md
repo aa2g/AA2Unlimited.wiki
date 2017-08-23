@@ -48,6 +48,10 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
   - uses the dick controls and has bones that can be moved and shaped however you want
   - extract in your AA2_MAKE\data\sets
 
+* [Props: Cat Paws](https://mega.nz/#F!dUk1ERSK!jUqqrEw2S6-mKKxsy1kpwA)
+  - includes resources and example skeletons to add cat paws
+  - extract in your AA2_MAKE\data\sets\!props_paws
+
 * [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA!JEVgTZQS)
   - An anon is upkeeping an All-In-One props collection with fixes where appropriate. Same instructions as always.
 

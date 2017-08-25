@@ -1,11 +1,8 @@
 ### Naming conventions 
 
-Pure lua apis are ```underscore_lowercase```, where's C++ bindings are
-exported to Lua are `CamelCase`, possibly with `g_hungarianNotation`.
-
-Lua world is lowercase, C++ world is hungarian camel, and mixing of the
+Lua world is lowercase, C++ world is `g_hungariancamel`, and mixing of the
 two is mainly to prevent pointless renaming - C++ structure directly bound to
-to Lua will usually keeps its C++ name as-is. Also makes it clearly visible
+to Lua will usually keep its C++ name as-is. Also makes it clearly visible
 what comes from where.
 
 ## Script template

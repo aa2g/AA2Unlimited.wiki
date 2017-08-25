@@ -87,8 +87,7 @@ on.ui_event(state)
 ```
 
 Typically, event arguments directly map C++ types,
-so grep AAU source_code for [LUA_EVENT](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT&type=)
-- events where return value matters to C++, and [LUA_EVENT_NORET](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT_RET&type=) -
+so grep AAU source_code for [LUA_EVENT](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT&type=) - events where return value matters to C++, and [LUA_EVENT_NORET](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT_RET&type=) -
 where return value is ignored (but passed parameters can be still often
 mutated by lua).
 

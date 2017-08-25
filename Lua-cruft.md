@@ -1,7 +1,7 @@
 ### Naming conventions 
 
 Pure lua apis are ```underscoe_lowercase```, where's win32 and AAU C++ apis
-exported to Lua are `CamelCase`, possibly with `g\_HungarianNotation`.
+exported to Lua are `CamelCase`, possibly with `g_HungarianNotation`.
 
 This both to avoid renaming madness (Lua world is lowercase, C++ world is
 hungarian camel) and to make it clearly visible what comes from where.
@@ -47,7 +47,6 @@ end
 
 return _M
 ```
-
 ## Script event APIs
 
 In top level block of scripts, you put event handlers like so:
@@ -64,26 +63,27 @@ Currently supported events:
 
 ```
 on.d3d9_preload(d3dmodule)
-on.launch()
-on.first_tick(hwnd)
-on.load_card(seat,saveortransfer)
+on.launch() -- right after one clicks launch the game
+on.first_tick(hwnd) -- first tick of the game. from this point on, its safe to assume theres a 3d context
+on.load_card(seat,saveortransfer) -- a character is loaded into seat (either by adding a student, or loading a save)
 on.unload_card(seat)
 on.start_h(hinfo)
 on.end_h(hinfo)
 on.change_h(hinfo,prevpos,prevactive,prevpassive,prevactiveface,prevpassiveface)
-on.char_spawn(char)
-on.char_update(char)
-on.char_despawn(char)
-on.answer(yesno, answerstruct)
-on.clothes(clothes, seatnumber)
-on.move(actionparams)
+on.char_spawn(char) -- right before character hipoly being spawned
+on.char_spawn_end(char) -- right after hipoly spawned
+on.char_update(char) -- (already spawned) hipoly update
+on.char_despawn(char) -- hipoly being despawned
+on.answer(yesno, answerstruct) -- NPC or PC answering
+on.clothes(clothes, seatnumber) -- NPC or PC changing clothes
+on.move(actionparams) -- NPC moving somewhere
 on.convo_npc_answer(convostruct)
 on.convo_pc_answer(convostruct)
 on.ui_event(state)
 
 ```
 
-TODO: This is all undocumented - typically, arguments directly map C++ types,
+Typically, event arguments directly map C++ types,
 so grep AAU source_code for [LUA_EVENT](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT&type=)
 - events where return value matters to C++, and [LUA_EVENT_NORET](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=LUA_EVENT_RET&type=) -
 where return value is ignored (but passed parameters can be still often
@@ -102,6 +102,56 @@ is constructed by ```mod_edit_config()``` when you hit 'Settings' in script tab.
 In turn, these variable names are hooked to the table (via metatable) which
 points it directly to script's config object. Meaning if you modify any value
 in there (fe `options.var1 = 0`), calling `Config.save()` is enough.
+
+## High level APIs
+
+#### Utility functions
+
+```p(table)``` -- Pretty printer, recursively prints tables
+
+```exe_type``` -- global variable, string value of either "play" or "edit".
+
+```log.spam(format, args...)``` -- logs formatted string. other log levels are log.info, log.warn, log.error, log.crit.
+
+```print()``` -- behaves same as normal Lua print, but logs as spam
+
+```info()``` -- behaves like print(), but logs on info level
+
+```for name in readdir("path/mask") do...``` -- returns directory reading iterator
+
+```aau_path("comp","on","nent"....)``` appends path components to base (full) AAU path. No arguments simply returns the the AAU base path.
+
+```play_path()``` -- works same as aau_path, but for AA2Play
+
+```edit_path()``` -- works same as aau_path, but for AA2Edit
+
+```host_path()``` -- either ```edit_path``` or ```play_path```, depending on where the script is currently running.
+
+Theres much more, but mostly undocumented. Just read [init.lua](https://github.com/aa2g/AA2Unlimited/blob/master/AAUnlimited/Texts/init.lua)
+
+#### Global functions
+
+```SetLoadOverrides(skirt,boob,eye)``` configures overrides for model load. These are to be set inside `on.char_spawn` event, and reset to original values in `on.char_spawn_end`
+
+```GetCharacter(seat)``` retrieve character struct of given seat (or nil if vacant)
+
+```GetPlayerCharacter()``` retrieves char struct of PC
+
+```SetPlayerCharacter()``` sets current PC (very unsafe, useable only for short durations in restricted context)
+
+```SetFocusBone(bone,offx,offy,offz)``` -- Makes camera track a particular bone (ExtClass::Frame instance). Mainly used for POV. nil bone stops tracking.
+
+```xx = LoadXX(displaylist,ppname,filename)``` loads a particular xx file, and returns ExtClass::XXFile instance. display is typically a global structure, there are bunch for various parts of the game. set ```bLogPPAccess=2``` to trace LoadXX events the game makes, and you can copy displaylist values from there, provided those are a fixed global.
+
+```PPReadFile(ppname,filename)``` retrieves contents of filename in ppname, as raw string. all overrides and shadow sets apply, ie its same operation the game makes to load assets.
+
+Both ```PPReadFile and LoadXX``` must be provided with *full path* to ppfile, ie you need to construct it using ```play_path / edit_path```.
+
+#### External classes access
+
+```cast("classname", dword) -> userdata```
+Casts arbitrary pointer to given ExtClass. Example: ```cast("ExtClass::CharacterStruct", 0x12345678)```
+Once something becomes an extclass instance, its methods can be invoked (see earlier paragraphs about [bindLua()](https://github.com/aa2g/AA2Unlimited/search?utf8=✓&q=bindLua&type=) )
 
 ## The low level stuff
 Anything which takes 'addr' as first argument can be prefixed with ```g_```, in
@@ -316,4 +366,4 @@ will obviously not have any field/method access proxies, you can merely
 pass the instance pointer around.
 
 
-
+#

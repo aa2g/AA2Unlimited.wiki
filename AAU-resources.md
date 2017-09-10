@@ -52,7 +52,7 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
   - includes resources and example skeletons to add cat paws
   - extract in your AA2_MAKE\data\sets\!props_paws
 
-* [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA!JEVgTZQS)
+* [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA)
   - An anon is upkeeping an All-In-One props collection with fixes where appropriate. Same instructions as always.
 
 ## Overrides

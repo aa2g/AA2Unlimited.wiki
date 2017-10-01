@@ -5,10 +5,7 @@ two is mainly to prevent pointless renaming - C++ structure directly bound to
 to Lua will usually keep its C++ name as-is. Also makes it clearly visible
 what comes from where.
 
-The only (optional) exception to this is Lua classes, the convention for those 
-to start with upper case letter (but then keep it lowercase and with underscores).
-
-Also, variables holding constants should be all-caps.
+Also, local variables holding constants should be all-caps.
 
 ## Script template
 

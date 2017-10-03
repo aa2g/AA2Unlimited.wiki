@@ -6,7 +6,7 @@ Most values are byte (0-255). if prefixed with bSomething, it's typically a bool
 
 (0 uniform, 1 sports...)
 ```
-GetCharacter(10):m_clothes(1).slot = 5
+GetCharacter(10).m_charData:m_clothes(1).slot = 5
 ```
 
 Changes sports uniform slot to 5 of character at seat 10.

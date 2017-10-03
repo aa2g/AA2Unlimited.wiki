@@ -9,8 +9,19 @@ Most values are byte (0-255). if named like bSomething, hasSomething isSomething
 GetCharacter(10).m_charData:m_clothes(1).slot = 5
 ```
 
-Changes sports uniform slot to 5 of character at seat 10.
+Changes sports uniform slot to 5 of character in seat 10.
 
+In some cases we need to change an array item value instead of retrieving it - to do that, give second argument with new value to the indexing function:
+
+(0 - front, 1 - side ...)
+```
+print("old hair is " % GetCharacter(10).m_charData.m_hair:hairs(0))
+GetCharacter(10).m_charData.m_hair:hairs(0, 5)
+```
+
+Prints the old slot, then sets front hair slot to 5.
+
+## Exposed m_charData subfields
 ```
 intelligence
 intelligenceClassRank

@@ -2,7 +2,7 @@
 
 The data fields are visible via `m_charData` subfield retrieved via `GetCharacter(seatnumber)` or acquired in the course of `on.` event.
 
-Most values are byte (0-255). if prefixed with bSomething, it's typically a bool (use byte values 0 and 1, not lua bools). Colors are integer numbers with rgba value. Arrays are indexed from 0, and accessed as function call `:arrayname(index)`, not with [], for example:
+Most values are byte (0-255). if named like bSomething, hasSomething isSomething, it's typically a bool (use byte values 0 and 1, not lua bools). Colors are integer numbers with rgba value. Arrays are indexed from 0, and accessed as function call `:arrayname(index)`, not with [], for example:
 
 (0 uniform, 1 sports...)
 ```

@@ -14,7 +14,7 @@ Then select files you want to extract:
 pp2match 'mask'
 ```
 
-Mask is a lua pattern matched internal filelist of all pp2s loaded, which are all of format 'ppfilename.pp/somefileinpp.suffix'.
+Mask is a lua pattern matched against internal filelist composed of all pp2s currently loaded. All files in there are of format 'ppfilename.pp/somefileinpp.suffix', and perhaps `texture/subfolder/.../something.bmp`.
 
 It's similiar to regexes, but wildcards are `.*`, not just `*`. Typically just knowing part of the filename will suffice, like so:
 

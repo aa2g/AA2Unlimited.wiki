@@ -11,12 +11,13 @@ require 'pp2util'
 Then select files you want to extract:
 
 ```
+pp2match 'mask'
+```
+
+Mask is a lua pattern matched internal filelist of all pp2s loaded. It's similiar to regexes, wildcards are `.*`, not just `*`. But typically just knowing part of the filename will suffice, like so:
+
+```
 pp2match 'ppfilename.pp/somefileinpp.suffix'
-```
-
-Mask is a lua pattern (similiar to regexes, wildcards are `.*`, not just `*`), but typically just knowing part of the filename will suffice, like so:
-
-```
 pp2match 'jg2p01_00_hexa_u.pp'
 ```
 

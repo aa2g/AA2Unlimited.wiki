@@ -11,10 +11,10 @@ require 'pp2util'
 Then select files you want to extract:
 
 ```
-pp2match(mask)
+pp2match 'ppfilename.pp/somefileinpp.suffix'
 ```
 
-Mask is a lua pattern, but typically just knowing part of the filename will suffice, like so:
+Mask is a lua pattern (similiar to regexes, wildcards are `.*`, not just `*`), but typically just knowing part of the filename will suffice, like so:
 
 ```
 pp2match 'jg2p01_00_hexa_u.pp'
@@ -22,7 +22,9 @@ pp2match 'jg2p01_00_hexa_u.pp'
 
 Will select all contents of pp file packed in pp2. You can narrow the selection to some particular contents, too:
 
+```
 pp2match 'jg2p01_00_hexa_u.pp/.*tga'
+```
 
 Will select only tgas in that file. If you're ok with what is selected, type:
 

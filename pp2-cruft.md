@@ -10,7 +10,9 @@ require 'pp2util'
 
 Then select files you want to extract:
 
-```pp2match(mask)```
+```
+pp2match(mask)
+```
 
 Mask is a lua pattern, but typically just knowing part of the filename will suffice, like so:
 
@@ -24,6 +26,8 @@ pp2match 'jg2p01_00_hexa_u.pp/.*tga'
 
 Will select only tgas in that file. If you're ok with what is selected, type:
 
-```pp2dump()```
+```
+pp2dump()
+```
 
 And it will save the files which were selected in *last* ```pp2match()``` command.

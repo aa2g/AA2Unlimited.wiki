@@ -15,24 +15,22 @@ Here we'll be collecting assets to be used with AAU. If you want to add some  of
   - extract in your AA2_PLAY\data\sets
 
 ## Props
-Props porting guide can be found [here](http://imgur.com/0QRQhfU)
+Since *AAUnlimited v0.5.0* release props come in a few varieties:
+* Regular props aka `items` - free-floating objects. You can load any number of them. They should be stored in AAUnlimited\poser\items
+* CharProps aka `charitems` - skeleton-bound objects. Only one per character but they can be bound to the skeleton and follow the character animation.  They should be stored in AAUnlimited\poser\charitems
+* Legacy props aka old props - same as CharProps but they follow an old frame naming convention. They should be simply renamed and stored in AAUnlimited\poser\charitems. If the prop has 3 versions(for each character height) you can pick any of them.
+
+Legacy Props porting guide can be found [here](http://imgur.com/0QRQhfU)
 
 * [Props Skeletons](https://mega.nz/#F!1Ul01QTK!7XZhSSX3j-XEYUTmEnzAfQ)
   - Skeletons used by the poser. You have to manually add your props to see them ingame.
   - This set is to be used as a base for other props sets.
-  - extract in your AA2_MAKE\data\sets
 
 * [Props: USA Guns](https://mega.nz/#F!UIEFQI6a!KwMx_bWVFSEs71znVpF7Jw)
   - Contains an assortment of WW2 guns used by the USA.
-  - extract in your AA2_MAKE\data\sets
 
 * [Props: Double dildo](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA)
   - Contains a double dildo.
-  - extract in your AA2_MAKE\data\sets
-
-* [Props: Food Stuffs](https://mega.nz/#F!JrYWGbzQ!5iXWDVlsXALMU8rgSo4f1w)
-  - Contains various food items.
-  - extract in your AA2_MAKE\data\sets
 
 * [Props: Lewd Set Vol1](https://mega.nz/#!q143TAIR!_34N8JKEjw7HGMkw-8U1vdzcxeA7ng11GFWH8aWH9Z8)
   - This set contains:        
@@ -41,16 +39,13 @@ Props porting guide can be found [here](http://imgur.com/0QRQhfU)
     - plain band-aid (applied <you know where>, following animation)
     - plain band-aid (free, standard prop)
     - Japanese lube bottle (free, standard prop)
-  - extract in your AA2_MAKE\data\sets
 
 * [Props: Male Genital Penis for Females](https://mega.nz/#F!dUk1ERSK!jUqqrEw2S6-mKKxsy1kpwA)
   - port of the male penis to be used in the AAU Poser or as override for futas
   - uses the dick controls and has bones that can be moved and shaped however you want
-  - extract in your AA2_MAKE\data\sets
 
-* [Props: Cat Paws](https://mega.nz/#F!dUk1ERSK!jUqqrEw2S6-mKKxsy1kpwA)
-  - includes resources and example skeletons to add cat paws
-  - extract in your AA2_MAKE\data\sets\!props_paws
+* [Props: many things](https://mega.nz/#F!hqYBSYQT!sjzH0HALAJqiU_bpwg8gkQ!k2IikK7B)
+  - includes the old food props and many new stuff
 
 * [Props collection](https://mega.nz/#F!oEtXjCJS!l-Y15fxd4qklH0N5C6kJaA)
   - An anon is upkeeping an All-In-One props collection with fixes where appropriate. Same instructions as always.

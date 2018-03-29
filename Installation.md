@@ -1,3 +1,6 @@
+## AA2Mini
+AA2Mini users don't have to follow any installation instructions. Just unpack and overwrite the existing AA2Unlimited folder to update your current install. Never, under no circumstances, shall you delete any file inside the AA2Unlimited folder.
+
 ## System Requirements
 * Window 7 with Service Packs or newer
 * [Visual C++ 2015 Redistributable packages (both x86 and x64)](https://www.microsoft.com/en-us/download/details.aspx?id=52685)
@@ -10,9 +13,9 @@
     _**Warning: This will modify your game. Consider backing up your files before patching**_
 5. You can now play the game. You don't have to run AAUnlimitedExe or AAFace or a Locale Emulator anymore.
 ## Update
-Repeat steps 1. and 2. from the [Install](#install) section above
+Repeat steps 1. and 2. from the [Install](#install) section above. Do not patch the exes again.
 
 ### Usual gotchas when updating:
-- Something changed in _AAUnlimited/mod_, just delete that old folder before copying the new one over, no settings are kept there.
 - Some scripts don't like your past script settings. Open _savedconfig.lua_ in notepad, and delete line starting with mod= (very long line, hit shift-end)
 - When everything fails, delete old _AAUnlimited_ folder, and place a new version there. There is no need to run the patcher again, as long the folder name is the same.
+

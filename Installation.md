@@ -12,8 +12,8 @@ AA2Mini users don't have to follow any installation instructions. Just unpack an
 
     _**Warning: This will modify your game. Consider backing up your files before patching**_
 5. You can now play the game. You don't have to run AAUnlimitedExe or AAFace or a Locale Emulator anymore.
-## Update
-Repeat steps 1. and 2. from the [Install](#install) section above. Do not patch the exes again.
+## Updating
+Download the latest AAUnlimited and just extract it into your existing AAUnlimited folder. Override all conflicts. Do not patch the exes again.
 
 ### Usual gotchas when updating:
 - Some scripts don't like your past script settings. Open _savedconfig.lua_ in notepad, and delete line starting with mod= (very long line, hit shift-end)

@@ -1,5 +1,3 @@
-# General tab
-
 Make modcards, assign clothes, and make styles.
 
 ![](https://i.imgur.com/MWbkTYh.png)

@@ -1,4 +1,6 @@
-Here is where you **create** custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the Modules section instead. 
+Here is where you **create** custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the **Modules **section instead. 
+
+# Trigger making guide
 
 Here is an explanation of how triggers work and how to make them.
 

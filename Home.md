@@ -87,7 +87,20 @@ You don't. Those scripts are deprecated. Use [Global Overrides](https://github.c
 
 
 ### Is there gay sex? Futas? Traps?
-Gay sex can be activated by changing the "unlocks" script settings. To do that, run the game, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab in the AAU launcher, click the "unlocks" script, and click "Settings". 
-If you want to make a futa, there's an AAU pack just for that purpose.
+Gay sex can be activated by changing the "unlocks" script settings. To do that, run the game, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab in the AAU launcher, click the "unlocks" script, and click "Settings". Check the checkbox to turn on homosex.
+
+If you want to make a futa, there's an [AAU pack](https://github.com/aa2g/AA2Unlimited/wiki/Archive-Overrides#downloads) just for that purpose.
+
+
+### How do I get to the classroom/beach/bathhouse/etc...?
+Load them via the AAU poser and/or grab the 3D Rooms mod. 3D Rooms replaces chairs, tables, and assorted generic backgrounds with 3D environments when you initiate an H-scene and/or enter dialogue in an area. If you use More Cumming Positions with this mod, don't forget to grab the patch. There are two, one for unlocked and one for normal. Use only one at a time. 
+
+
+### I'm trying to use one of the uncensors and it still has a mosaic on it!
+If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **check **the option labeled "MkIII (chinpo .bmp -> .tga texture)
+
+
+If you're using the SVII uncensor or no uncensor at all, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **un-check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
+
 
 

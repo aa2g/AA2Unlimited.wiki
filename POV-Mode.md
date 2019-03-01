@@ -1,4 +1,4 @@
-For the VR enthusiast. POV mode is enabled/disabled and configured by the facecam toggle in the launcher scripts tab.		
+For the VR enthusiast. POV mode is enabled/disabled and configured by the facecam toggle in the launcher [scripts tab](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts).		
 	
 To enable POV mode in-game you have to be having sex.		
 	

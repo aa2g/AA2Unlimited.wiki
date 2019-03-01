@@ -37,6 +37,9 @@ Here you will be able to set various card-specific features. There are tabs.
 
 ## Additional Features entries
 - [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
+- [pp2](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called pp2 that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster.
+
+
 - [H-Positions](https://github.com/aa2g/AA2Unlimited/wiki/H-Positions) - Enables you to have as many sex positions as you can fit on your screen.
 - [Shadow Sets](https://github.com/aa2g/AA2Unlimited/wiki/Shadow-Sets) - Shadow sets allow you to override any component in a .pp file in real-time with any same-named component.
 - [POV Mode](https://github.com/aa2g/AA2Unlimited/wiki/POV-Mode) - For the VR enthusiast.

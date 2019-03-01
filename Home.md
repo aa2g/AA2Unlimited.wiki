@@ -75,7 +75,19 @@ https://tsukiyo.me/AAA/mods/
 
 
 ### How do I get the subtitle overlay to work with AAU?
-AAUnlimited has its own subtitle overlay. Turn it on in the [scripts](-How do I get the subtitle overlay to work with AAU?
-) tab AND the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab.
+AAUnlimited has its own subtitle overlay. Turn it on in the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab AND the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab.
+
+
+### How do I make my game look pretty?
+Turn off blur in the AAU launcher, set the mipmap setting to Normal or Best, turn on anti-aliasing, follow the [Visual Tweak Guide](http://pastebin.com/7pzMguDw).
+
+
+### I wanted to use the hair highlighter/sclera changer to change my default sclera/hair highlight. How do I do that with AAU?
+You don't. Those scripts are deprecated. Use [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) if you want to make changes apply to all characters. 
+
+
+### Is there gay sex? Futas? Traps?
+Gay sex can be activated by changing the "unlocks" script settings. To do that, run the game, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab in the AAU launcher, click the "unlocks" script, and click "Settings". 
+If you want to make a futa, there's an AAU pack just for that purpose.
 
 

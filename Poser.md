@@ -141,3 +141,42 @@ The Clothes tab allows you to edit the outfit state of any loaded characters whe
 - There is a known visual bug such that, when loading more than 11 characters in the poser, characters 12 and 13 are not affected by the game's light sources. This can be fixed with the following console command: walk_fixlight(GetCharacter(10).m_xxLegs.m_root,2)							
 - Important GOOD NEWS: if the game crashes while you are posing, you can still save the pose/scene! Just save as though everything was fine (but as a new copy - backups save lives!) and then close the crashed game.							
 									
+## Lighting 
+The Lighting tab allows you to edit the lighting of the scene, whether you're in conversation or the clothing menu or sex.
+
+![](https://i.imgur.com/IfcuHEY.png)
+
+Downloads & Resources:
+
+Resources						
+Various links for props and poses						
+						
+Frozen Skirt 						
+Useful for posing in skirts. It is a Char Prop, so it goes in \poser\charitems.						
+	Frozen Skirt	https://www.tsukiyo.me/AAA/FrozenSkirt.xx				
+						
+Props and Rooms* (in other words, more props)						
+	Cool stuff	https://mega.nz/#F!hqYBSYQT!sjzH0HALAJqiU_bpwg8gkQ!k2IikK7B				
+	Links for stuff	https://github.com/aa2g/AA2Unlimited/wiki/AAU-resources				
+	Toys and stuff	https://mega.nz/#F!5YchBKbS!xS_4loH7bvduzZ8d7ReCsw				
+	Merry stuff	https://mega.nz/#F!2NYmURQZ!kaUirfy-eB-w6xlCXTsMtg				
+	Stupid stuff**	https://mega.nz/#F!9tYlRbCT!uPzKgAPetJs9nAwfX-m7Eg				
+	Fantasy stuff	https://mega.nz/#F!MbAiRbJa!9nsRZUebJO5uqEbGKwD6ug				
+	Film-noire stuff	https://mega.nz/#F!oBsxXJiS!ELQWlSZ2lnz54iDd7PVYqw				
+	Lazy stuff	https://mega.nz/#F!5IAS1AKY!fsQZlcmSEIPn4-xYceKp1w				
+	*names do not actually represent the types of contents in the megas					
+	**has pictures of many rooms, for quick reference					
+						
+Poses (if they aren't .pose files you'll have to convert them to use them)						
+	Plastic	https://mega.nz/#F!fRNTRIAY!lKoHdUXqyTrYq3I9cuBawQ				
+	Luna	http://tsukiyo.me/AAA/p/				
+	Hexa	https://mega.nz/#F!mx0ijRzT!2IUkhrS9GOBYrvJJd-kMOw				
+	Shimapanon	https://mega.nz/#F!2pIXTAzS!IjPDBxWTcLHHMJDRlWNnSA				
+	Lesbianon	https://mega.nz/#F!cYxFnAaK!FJ64M_P9fwEvl_qGHe0yaA				
+	Anon (11)	https://mega.nz/#F!AxI0AajR!SR4tI001KbIybD28jDjQvA				
+	Toy	https://mega.nz/#F!4NcwBKjI!BCBf58hrgU6euVypjmJD0w				
+	Anon (1)	https://mega.nz/#F!VJVQnbbC!ipBbMrbvnfVXwc7724boew				
+	Link	https://mega.nz/#F!UU1BSbYT!gyiPYwrVzI_J9MCE1lQj7g				
+	Anon (24)	https://mega.nz/#F!3lVWjDRa!NzjAGX4kn-Xo6-M3lqU-mA				
+	Monstrous	https://mega.nz/#F!rSwXzIpa!Yb77NAZHP55UYtj0w4cBtQ				
+	Collection	https://mega.nz/#F!gwxyiJIB!t7lROtRH353on8EXo2g-2Q				

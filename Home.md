@@ -5,9 +5,15 @@
 
 
 ## UI Explanation
-AAUnlimited's UI is divided into two main sections. The launcher options, the AAUnlimited Maker Window. Through this you can enable or disable various AAUnlimited features.
+AAUnlimited's UI is divided into three main sections. The launcher options, the AAUnlimited Maker Window, and the Poser. Through this you can enable or disable various AAUnlimited features.
 
-- [Launcher Options](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options)
+
+### Launcher Options 
+
+- [Graphics](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#graphics) - Set various graphics settings
+- [Settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) - Enable/disable many AAU Features
+- [Scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) - Configure even more additional options.
+
 
 ### AAUnlimited Maker Window
 Here you will be able to set various card-specific features. There are tabs. 

@@ -39,5 +39,16 @@ Save/Load poses and scenes for quick future access.
   - Props - Lock all loaded props.							
   - Camera - Lock camera angle.							
 - Delete - Delete the selected pose/scene. There is a popup second-check to prevent accidental deletion. 							
-- Animation - Select base pose. Pose 0 is present in all situations, while any pose 1 and above varies depending on setting (clothing screen, sex, etc).							
-- Reset Pose - Reset all changes made to the base pose			
+- Animation - Select **base pose**. Pose 0 is present in all situations, while any pose 1 and above varies depending on setting (clothing screen, sex, etc).							
+- Reset Pose - Reset all changes made to the **base pose**			
+
+
+When making/naming poses, consider using the following naming convention to help people know where to use the pose:									
+ - T_posename - T-stance pose 0	*As previously stated, poses made with base pose 0 can be used in any situation/location in the game.						
+ - M_posename - Clothing Screen	M is for "Maker" since the clothing area uses your Maker pose files.						
+ - D_posename - Dialogue							
+ - I_posename - H-intros							
+ - H_posename - H-positions							
+ - B_posename - Bukkake							
+ - For two-character poses like sex positions, name the poses posename_0 and posename_1 respectively. (Don't forget to save the pose for both characters when posing 2 at once, since it only saves the pose for the selected character)								
+									

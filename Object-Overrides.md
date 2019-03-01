@@ -22,5 +22,5 @@ You can only make overrides with files in the override folder.
 ## Downloads
 
 - [AAU Faceparts Pack](https://drive.google.com/open?id=1Ix0Km4mCbCmluvWsNi4TcZdKRZZL9v3E)
-- [Pierced Ears Pack)(https://mega.nz/#F!FSwCDKCZ!w7t5rngkFq0LR7C-DMWodQ!Ybg3QCpb)
+- [Pierced Ears Pack](https://mega.nz/#F!FSwCDKCZ!w7t5rngkFq0LR7C-DMWodQ!Ybg3QCpb)
 							

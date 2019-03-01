@@ -8,7 +8,7 @@ Tans follow the same structure as Tantoo tans, each in their own subfolder insid
 
 [This zip](https://mega.nz/#F!gxJRHZCB!3M0Bvx8g2eDoBWueCA2Y4A) contains a collection tan subfolders that you can drop right into that folder.
 
-The High Pixel Density Skin mod is required for AAU tans to work properly. AA2 Mini comes with the pp2 version. Download it [here(pp2 link)](http://lolicore.org/static/pp2/35_hipixel_skin.pp2) or [here(AA2Install link)](https://mega.nz/#F!ZMh1QD5a!lPAANflSsmkjOjywPatYCg)
+The High Pixel Density Skin mod is required for AAU tans to work properly. Download it [here(pp2 link)](http://lolicore.org/static/pp2/35_hipixel_skin.pp2) or [here(AA2Install link)](https://mega.nz/#F!ZMh1QD5a!lPAANflSsmkjOjywPatYCg)
 
 ## Notes
 

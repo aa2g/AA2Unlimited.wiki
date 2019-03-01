@@ -30,3 +30,16 @@ Here you will be able to set various card-specific features. There are tabs.
 - [Body Sliders](https://github.com/aa2g/AA2Unlimited/wiki/Body-Sliders) - Face sliders, Ass sliders, Thighs, Breasts, everything.
 - [Triggers](https://github.com/aa2g/AA2Unlimited/wiki/Triggers) Here is where you create custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the **Modules **section instead.
 - [Modules](https://github.com/aa2g/AA2Unlimited/wiki/Modules) - Modules are bundles of triggers that work as custom character traits. They don't merely modify the game's Ai, they add to it things that were previously not possible.
+
+
+## Poser
+- [Poser](https://github.com/aa2g/AA2Unlimited/wiki/Poser) - Allows you to freely move the bones and frames of a character (or characters) to make custom poses.
+
+## Additional Features entries
+- [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
+- [H-Positions](https://github.com/aa2g/AA2Unlimited/wiki/H-Positions) - Enables you to have as many sex positions as you can fit on your screen.
+- [Shadow Sets](https://github.com/aa2g/AA2Unlimited/wiki/Shadow-Sets) - Shadow sets allow you to override any component in a .pp file in real-time with any same-named component.
+- [POV Mode](https://github.com/aa2g/AA2Unlimited/wiki/POV-Mode) - For the VR enthusiast.
+- [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) - They seek out texture files that are part of xx files already and replace them by filename. 
+
+

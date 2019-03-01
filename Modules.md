@@ -10,14 +10,14 @@ Get the latest modules from [here](https://pastebin.com/R4DW0dxw). That link has
 
 ### What are the requirements I have to meet to be able to use modules?
 - Ensure your game is up to date and that the game works well without the modules. 
-- You need AAUnlimited to use modules. Read the installation guide https://github.com/aa2g/AA2Unlimited/wiki/Installation. You should be using AA2Mini if you aren't, it comes with AAUnlimited installed.
+- You need AAUnlimited to use modules. Read the installation guide https://github.com/aa2g/AA2Unlimited/wiki/Installation.
 - A lot of modules require you to have homosex enabled. Your game will crash if you don't. In AAU launcher, go to scripts tab and open up the settings of "unlocks". There, tick "Enable homosex" and press okay to save your settings. Like this:
 
 ![](https://i.imgur.com/tJDxeoa.png)
 
 
 ### How do I install modules?
-- Download the zip from [this link](https://mega.nz/#F!0KQSGDJJ!zBku2sp64YZO69_nyjQLPw), and then unzip it in your 'data/override/module' folder. Create the folder if you don't have it. You would have had the folder there if you were using AA2Mini. After this, you can add them to cards in AA2Edit in the AAU modules tab.
+- Download the zip from [this link](https://mega.nz/#F!0KQSGDJJ!zBku2sp64YZO69_nyjQLPw), and then unzip it in your 'data/override/module' folder. Create the folder if you don't have it. After this, you can add them to cards in AA2Edit in the AAU modules tab.
 
 ### How do I apply modules to cards?
 - Open the card you want to apply the modules to in AA2Edit. Select the modules tab. In the left column is the list of available modules. Select the one you want and click on the arrow button "-->" and it will move to the right column, labeled "In Use". Save the card and that's it. To remove modules, select one in the right column and click on the arrow button "<--".

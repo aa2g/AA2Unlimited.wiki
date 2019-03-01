@@ -72,12 +72,7 @@ Get the latest modules from [here](https://pastebin.com/R4DW0dxw). That link has
 
 ### The module is telling me to create a style. What is that?
 - By making a style you give your card alternate appearance. Your card can switch between these two appearances in-game. For example, Pregnancy module asks you to assign pregnancy clothes with bulged belly on the pregnancy style which the girl would change to when she becomes pregnant.
-As to how to add/remove/edit styles, follow this guide: 
-
-![](https://i.imgur.com/hgc7qyX.jpg)
-
-So, to make a style, open the general tab in the AAU window. Type in the name of the style and click add. This will create a style with that name and add it to the list of available styles. Click on its name to switch to that style. Now when you make edits to your girl's appearance, you will be editing this style. It saves automatically, so you can safely switch to another style after making your edit.
-
+As to how to add/remove/edit styles, follow [this guide](https://github.com/aa2g/AA2Unlimited/wiki/General-tab).
 
 ### How do I know which modules combine well and which don't?
 - You should be reading the module descriptions to figure out which modules DON'T combine well. For example, you shouldn't make your girl both Loyal and Cheating. Or give her Breast Envy but make her a Cowtits Lover. Try to think about what a module does and whether it would conflict with what other modules do. H-Style changes style during sex, and Fashionable changes style into one defined within a range every day. No conflict. But if you apply Fashionable and say Sunday Fashion, come Sunday both modules will try to change style at the same time.

@@ -1,4 +1,4 @@
-For the rape enthusiast.					
+The NPC's Ai controls the sex scene.				
 							
 - H-Ai is enabled or disabled in the launcher's [settings tab](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles).							
 - To enable H-AI in-game you must be raped, either by a scheming character (Force) or an Evil one (Daily H). They have separate settings in the launcher. If you have modules enabled, then some modules might initiate H-Ai.						

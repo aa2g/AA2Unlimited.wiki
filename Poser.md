@@ -146,6 +146,7 @@ The Lighting tab allows you to edit the lighting of the scene, whether you're in
 
 ![](https://i.imgur.com/IfcuHEY.png)
 
+
 ## Downloads & Resources:					
 Various links for props and poses						
 						

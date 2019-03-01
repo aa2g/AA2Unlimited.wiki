@@ -32,4 +32,11 @@ This example is a simple snowflaking background/border set.
 ### Notes		
 - Certain list files only load once, at the start of the game. As such, these specific files cannot be updated in real-time.					
 - You must place sets in the appropriate data folders to find the pp files they are overriding. Play sets in \play\data\, Maker sets in \maker\data\.					
-- Regarding load priority, the game seems to favor pp naming convention priority over filetype priority. In other words, is a personality is available as both standalone and in a personality pack, and you have both in your data folder, the names of the p00 files for those two verions will determine which is loaded, not whether one is pp2 or one is a shadow set. In file names, numbers have higher priority than letters (so p00_00_77.pp will load instead of p00_00_HEXA.pp2).					
+- Regarding load priority, the game seems to favor pp naming convention priority over filetype priority. In other words, is a personality is available as both standalone and in a personality pack, and you have both in your data folder, the names of the p00 files for those two verions will determine which is loaded, not whether one is pp2 or one is a shadow set. In file names, numbers have higher priority than letters (so p00_00_77.pp will load instead of p00_00_HEXA.pp2).	
+
+
+### Downloads 				
+
+- [UI Mods](https://mega.nz/#F!A0wjkRRA!AzKu7fWo2dowL_o75veW0Q)				
+- [Gay Sex](https://mega.nz/#F!hUZ0CCZA!1wT8AxSaGlxSQlrGJZS4tw)				
+- [Uguu Low Poly Eyes](https://mega.nz/#!QZtgGCrT!m-ooY1QR9BUZHlcr-L8DOIbT9xQtiABLt_lY1TIbAa4)					

@@ -12,10 +12,10 @@ AAUnlimited's UI is divided into two main sections. The launcher options, the AA
 ### AAUnlimited Maker Window
 Here you will be able to set various card-specific features. There are tabs. 
 
-- [General](https://github.com/aa2g/AA2Unlimited/wiki/General)
-- [Eye Texture Tab](https://github.com/aa2g/AA2Unlimited/wiki/Eye-Texture)
-- [Tan](https://github.com/aa2g/AA2Unlimited/wiki/Tan)
-- [Hair](https://github.com/aa2g/AA2Unlimited/wiki/Hair)
+- [General](https://github.com/aa2g/AA2Unlimited/wiki/General) - Make modcards, assign clothes, and make styles.
+- [Eye Texture Tab](https://github.com/aa2g/AA2Unlimited/wiki/Eye-Texture) - Gives you the ability to set a different texture for the right eye.
+- [Tan](https://github.com/aa2g/AA2Unlimited/wiki/Tan) - A custom tan for every girl.
+- [Hair](https://github.com/aa2g/AA2Unlimited/wiki/Hair) - Ability to add extra hairs, with custom hair highlight for every card.
 - [Mesh Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Mesh-Overrides) - Replace any texture in an xx file with a loose file.
 - [Archive Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Archive-Overrides) - Replace any file that's stored in a pp with some other file.
 - [Archive Redirects](https://github.com/aa2g/AA2Unlimited/wiki/Archive-Redirects) - Replace any file in one .pp with one from another .pp

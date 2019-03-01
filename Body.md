@@ -1,4 +1,4 @@
-Custom outline colors, custom shadow colors, and bone resizing
+Custom outline colors, custom shadow colors, and bone/frame editing.
 
 ![](https://i.imgur.com/OnpmGFY.png)
 

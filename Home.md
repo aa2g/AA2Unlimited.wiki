@@ -1,4 +1,26 @@
-# Installation
+# Getting Started
+
+## Installation
 - [Installing](https://github.com/aa2g/AA2Unlimited/wiki/Installation#install)/[Updating](https://github.com/aa2g/AA2Unlimited/wiki/Installation#updating) AAUnlimited.
 
-AAUnlimited's UI is divided into three main sections. The launcher options, the AAUnlimited Maker window, and the poser.
+
+## UI Explanation
+AAUnlimited's UI is divided into two main sections. The launcher options, the AAUnlimited Maker Window. Through this you can enable or disable various AAUnlimited features.
+
+- [Launcher Options](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options)
+
+### AAUnlimited Maker Window
+Here you will be able to set various card-specific features. There are tabs. 
+
+- [General](https://github.com/aa2g/AA2Unlimited/wiki/General)
+- [Eye Texture Tab](https://github.com/aa2g/AA2Unlimited/wiki/Eye-Texture)
+- [Tan](https://github.com/aa2g/AA2Unlimited/wiki/Tan)
+- [Hair](https://github.com/aa2g/AA2Unlimited/wiki/Hair)
+- [Mesh Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Mesh-Overrides) - Replace any texture in an xx file with a loose file.
+- [Archive Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Archive-Overrides) - Replace any file that's stored in a pp with some other file.
+- [Archive Redirects](https://github.com/aa2g/AA2Unlimited/wiki/Archive-Redirects) - Replace any file in one .pp with one from another .pp
+- [Object Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Object-Overrides) - Replaces a mesh inside a .xx file with one previously extracted from another .xx file. Overrides only affect the current card being made.
+- [Body](https://github.com/aa2g/AA2Unlimited/wiki/Body) - Custom outline colors, custom shadow colors, and bone/frame editing.
+- [Body Sliders](https://github.com/aa2g/AA2Unlimited/wiki/Body-Sliders) - Face sliders, Ass sliders, Thighs, Breasts, everything.
+- [Triggers](https://github.com/aa2g/AA2Unlimited/wiki/Triggers) Here is where you create custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the **Modules **section instead.
+- [Modules](https://github.com/aa2g/AA2Unlimited/wiki/Modules) - Modules are bundles of triggers that work as custom character traits. They don't merely modify the game's Ai, they add to it things that were previously not possible.

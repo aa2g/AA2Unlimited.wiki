@@ -1,7 +1,7 @@
 # Getting Started
 
 ## Installation
-- [Installing](https://github.com/aa2g/AA2Unlimited/wiki/Installation#install)/[Updating](https://github.com/aa2g/AA2Unlimited/wiki/Installation#updating) AAUnlimited.
+- [Installing](https://github.com/aa2g/AA2Unlimited/wiki/Installation)/[Updating](https://github.com/aa2g/AA2Unlimited/wiki/Installation#updating) AAUnlimited.
 
 
 ## UI Explanation

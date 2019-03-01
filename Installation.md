@@ -1,5 +1,5 @@
-## AA2Mini
-AA2Mini users don't have to follow any installation instructions. Just unpack and overwrite the existing AA2Unlimited folder to update your current install. Never, under no circumstances, shall you delete any file inside the AA2Unlimited folder.
+## Repacks
+If you are using any repack that already has AAUnlimited installed, you don't have to install AAUnlimited again. Just unpack and overwrite the existing AA2Unlimited folder to update your current install. Never, under no circumstances, shall you delete any file inside the AA2Unlimited folder. But please consider buying the game and supporting Illusion instead.
 
 ## System Requirements
 * Window 7 with Service Packs or newer

@@ -35,7 +35,7 @@ Here you will be able to set various card-specific features. There are tabs.
 ## Poser
 - [Poser](https://github.com/aa2g/AA2Unlimited/wiki/Poser) - Allows you to freely move the bones of a character (or characters) to make custom poses.
 
-## Additional Features entries
+## Additional Features
 - [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
 - [pp2](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called pp2 that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster.
 

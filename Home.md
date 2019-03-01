@@ -33,7 +33,7 @@ Here you will be able to set various card-specific features. There are tabs.
 
 
 ## Poser
-- [Poser](https://github.com/aa2g/AA2Unlimited/wiki/Poser) - Allows you to freely move the bones and frames of a character (or characters) to make custom poses.
+- [Poser](https://github.com/aa2g/AA2Unlimited/wiki/Poser) - Allows you to freely move the bones of a character (or characters) to make custom poses.
 
 ## Additional Features entries
 - [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
@@ -41,5 +41,41 @@ Here you will be able to set various card-specific features. There are tabs.
 - [Shadow Sets](https://github.com/aa2g/AA2Unlimited/wiki/Shadow-Sets) - Shadow sets allow you to override any component in a .pp file in real-time with any same-named component.
 - [POV Mode](https://github.com/aa2g/AA2Unlimited/wiki/POV-Mode) - For the VR enthusiast.
 - [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) - They seek out texture files that are part of xx files already and replace them by filename. 
+
+# FAQ
+
+### I have NVIDIA crashes or glitches. Help!
+NVIDIA crashes usually happen as soon as you launch the game. There is no simple fix for it. Try all combinations of [enabling and disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) **Type 2 Renderer**, **wined3d** (must disable win10fix when you enable wined3d) and **Software Vertex Processing**. For example:
+  - Have **win10fix** and **Type 2 Renderer** turned on, **wined3d** and **Software Vertex Processing** off
+  - Have only **wined3d** turned on
+  - Have **wined3d** and **Software Vertex Processing** turned on, **win10fix** and **Type 2 Rendering** off
+
+These are not all the possible combinations, but you get the idea. One of the combinations will work, but there's no standard one that will work on every system.
+
+### AAU doesn't work! I get something about vcredist!
+Install Visual C++ Redistributable x86 AND x64. You need both.
+
+
+### I'm trying to play this game on Windows 10 and I'm getting really low FPS! What do?
+Enable the **win10fix** [script](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) in the launcher. Exit out of the game and launcher, and restart.
+If that doesn't work, disable **win10fix** and enable **wined3d**, and restart the launcher/game.
+
+
+### AppLocale doesn't work on Windows 10
+You do not need any applocale programs, as AAUnlimited comes with its own fixlocale script. To enable it, run the game so the AAUnimited launcher shows up, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab and enable the "fixlocale" script. Scripts with check marks next to them are enabled.
+
+
+### I did the above and I'm getting weird things in the Maker, "/u" and "/v" during dialogue in Play ...
+The fixlocale script has a settings menu. To open it, click on the fixlocale script entry (DO NOT DISABLE IT), and click "Settings". Set "Force jp system langid" to "Always" and click OK. Then launch the game and you'll be set.
+
+
+### Where do I get pp2 mods?
+https://mega.nz/#F!F9p0yToK!0chYH6M7J4LSRLzMlVWoYg
+https://tsukiyo.me/AAA/mods/
+
+
+### How do I get the subtitle overlay to work with AAU?
+AAUnlimited has its own subtitle overlay. Turn it on in the [scripts](-How do I get the subtitle overlay to work with AAU?
+) tab AND the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab.
 
 

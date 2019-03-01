@@ -5,7 +5,7 @@
 
 
 ## UI Explanation
-AAUnlimited's UI is divided into three main sections. [The launcher options](https://github.com/aa2g/AA2Unlimited/wiki/Index#launcher-options), the [AAUnlimited Maker Window](https://github.com/aa2g/AA2Unlimited/wiki/Index#aaunlimited-maker-window), and the [Poser](https://github.com/aa2g/AA2Unlimited/wiki/Index#poser). Through this you can enable or disable various AAUnlimited features.
+AAUnlimited's UI is divided into three main sections. [The launcher options](https://github.com/aa2g/AA2Unlimited/wiki#launcher-options), the [AAUnlimited Maker Window](https://github.com/aa2g/AA2Unlimited/wiki#aaunlimited-maker-window), and the [Poser](https://github.com/aa2g/AA2Unlimited/wiki#poser). Through this you can enable or disable various AAUnlimited features.
 
 
 ### Launcher Options 

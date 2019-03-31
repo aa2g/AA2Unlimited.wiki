@@ -13,11 +13,10 @@ Drop a .xx file over XXObjectExtracter.vbs, a program in the AAUnlimited folder.
 
 ## Notes	
 
-This is how you'd grab elf ears from one face and apply them to another face. 					
-
-This requires knowing mesh names in the xx, so SB3U is invaluable.					
-
-You can only make overrides with files in the override folder.					
+- This is how you'd grab elf ears from one face and apply them to another face. 					
+- This requires knowing mesh names in the xx, so SB3U is invaluable.					
+- You can remove an unwanted override rule by selecting it and pressing `Delete` key.
+- You can only make overrides with files in the override folder.					
 
 ## Downloads
 

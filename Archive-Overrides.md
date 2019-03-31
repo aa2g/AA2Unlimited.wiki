@@ -14,7 +14,8 @@ Sets overrides for .pp files. A file within a PP package may be overridden with 
 
 ## Notes
 - This is where you make slime girls, or permanent futanari girls, give your card a one-of-a-kind head, apply a gradient hair texture, etc.					
-- If you write in the "Replace with" field, be sure to get the path right. The Browse button is a surer bet.					
+- If you write in the "Replace with" field, be sure to get the path right. The Browse button is a surer bet.
+- You can remove an unwanted override rule by selecting it and pressing `Delete` key					
 - After making your override rules, reload the model (by pressing the height button for example) to see the changes that you made.					
 - You can **only** make overrides with files in the override folder.	
 - If you are making new files, give them distinct, obvious, new names. Never give your new override the default file name.					

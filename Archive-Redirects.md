@@ -10,5 +10,6 @@ Sets override rules to redirect files from one PP package to another. Similar to
 - **Rule List** - The list of all active overrides of this type. Click one and press "delete" on your keyboard to remove it.					
 
 ## Notes
-
-As an example, you use this to replace a side hair with an extension hair, allowing you to have 2 extension hairs at the cost of a side hair. Unlike the Hair tab, these hairs would scale properly with the head and be affected by lighting properly.					
+		
+- As an example, you use this to replace a side hair with an extension hair, allowing you to have 2 extension hairs at the cost of a side hair. Unlike the Hair tab, these hairs would scale properly with the head and be affected by lighting properly.	
+- You can remove an unwanted redirect rule by selecting it and pressing `Delete` key					

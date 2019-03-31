@@ -12,8 +12,8 @@ Sets overrides for textures in .xx files. Overrides only affect the current card
 
 ## Notes
 
-- The first Selection box is generated automatically by the available textures in the girl's files. This updates in realtime. If you replace a texture, then change your mind and want to replace it with something different, you must write in the name of the originally-replaced texture (as the one you replaced it with will now be on the list). Always refresh the model in in the Maker with a height button first.					
-- At present, once you add a mesh override you cannot alter the file (locks out, "file in use"). To make changes you must save as a new filename and make a new override rule.					
+- The first Selection box is generated automatically by the available textures in the girl's files. This updates in realtime. If you replace a texture, then change your mind and want to replace it with something different, you must write in the name of the originally-replaced texture (as the one you replaced it with will now be on the list). Always refresh the model in in the Maker with a height button first.	
+- You can remove an unwanted override rule by selecting it and pressing `Delete` key.
 - You can only make overrides with files in the override folder.					
 - If you are making new files, give them distinct, obvious, new names. Never give your new override the default file name.					
 

@@ -90,19 +90,20 @@ This functionality is called Setting Load Overrides, or SetLoadOverrides for sho
 To activate a SetLoadOverride, simply type the text into the console input field and press "Run." 
 The list below explains the bahavior of each byte in the overrides. You can combine the modified bytes to combine effects.
 
-- `SetLoadOverrides(-1, -1, -1)` - All default
-- `SetLoadOverrides(0, -1, -1)` - Skirt						
-- `SetLoadOverrides(1, -1, -1)` - No skirt
-- `SetLoadOverrides(2, -1, -1)` - Default behavior for skirts
-- `SetLoadOverrides(-1, 0, -1)` - Remove invisibra					
-- `SetLoadOverrides(-1, 1, -1)`	- Force invisibra						
-- `SetLoadOverrides(-1, 2, -1)` - Default behavior for invisibras						`
-- `SetLoadOverrides(-1, -1, 0)` - No eye tracking						
-- `SetLoadOverrides(-1, -1, 1)` - Eyetrack: fast						
-- `SetLoadOverrides(-1, -1, 2)`	- Eyetrack: slow						
-- `SetLoadOverrides(-1, -1, 3)`	- Look away						
-- `SetLoadOverrides(-1, -1, 4)`	- Look away						
-- `SetLoadOverrides(-1, -1, 5)`	- Eyetrack: slowest				
+- `SetLoadOverrides(2, 2, -1)` - All default
+- `SetLoadOverrides(0, nil, nil)` - Skirt						
+- `SetLoadOverrides(1, nil, nil)` - No skirt
+- `SetLoadOverrides(2, nil, nil)` - Default behavior for skirts
+- `SetLoadOverrides(nil, 0, nil)` - Remove invisibra					
+- `SetLoadOverrides(nil, 1, nil)`	- Force invisibra						
+- `SetLoadOverrides(nil, 2, nil)` - Default behavior for invisibras						`
+- `SetLoadOverrides(nil, nil, 0)` - No eye tracking						
+- `SetLoadOverrides(nil, nil, 1)` - Eyetrack: fast						
+- `SetLoadOverrides(nil, nil, 2)`	- Eyetrack: slow						
+- `SetLoadOverrides(nil, nil, 3)`	- Look away						
+- `SetLoadOverrides(nil, nil, 4)`	- Look away						
+- `SetLoadOverrides(nil, nil, 5)`	- Eyetrack: slowest				
+- `SetLoadOverrides(nil, nil, -1)`	- Eyetrack: default				
 
 ### Poser Lighting Fix
 There is a known visual bug such that, when loading more than 11 characters in the poser, characters 12 and 13 are not affected by the game's light sources.

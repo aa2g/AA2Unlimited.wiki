@@ -1,6 +1,6 @@
 ## System Requirements
 * Window 7 with Service Packs or newer
-* [Visual C++ 2015 Redistributable packages (both x86 and x64)](https://www.microsoft.com/en-us/download/details.aspx?id=52685)
+* [Visual C++ 2015 Redistributable](https://go.microsoft.com/fwlink/?LinkId=615459)
 ## Install
 If already have AAUnlimited installed, you don't have to install AAUnlimited again. Just unpack and overwrite the existing `AAUnlimited` folder to update your current install. Never, under no circumstances, shall you delete any file inside the AA2Unlimited folder.
 

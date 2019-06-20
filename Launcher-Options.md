@@ -55,7 +55,7 @@ Configure even more additional options.
 ![](https://i.imgur.com/AMHHJmJ.png)
 
 - **Subtitles** - One of two toggles required to enable/disable subtitles. Enable both if you want subs.						
-- **wined3d** - Use OpenGL instead of Direct3D rendering. Use if having problems with 3D graphics. MUST uncheck Type2 rendering.	
+- **wined3d** - Use OpenGL instead of Direct3D rendering. Use if having problems with 3D graphics.
 - **win10fix** - Fixes the Win10 FPS issues. Check it if you're using windows 10.	
 - **stats** - For developers only. Adds console commands to show some class data.						
 - **reshade** - Facilitates using ReShade for visual tweaks.						

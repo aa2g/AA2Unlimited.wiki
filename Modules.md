@@ -34,7 +34,7 @@ Get the latest modules from [here](https://pastebin.com/R4DW0dxw). That link has
 
 
 ### The module descriptions are too vague, what does some module do?
-- Some modules were intentionally given obscure descriptions when the creator thought that knowing exactly what they do would take away from the magic. Usually descriptions are precise, but sometimes they go into great detail if using the module requires some form of in-game user input.
+- Some modules were intentionally given obscure descriptions when the creator thought that knowing exactly what they do would take away from the magic. Usually descriptions are concise, but sometimes they go into great detail if using the module requires some form of in-game user input.
 
 
 ### My game is crashing and I suspect it might be due to some module.

@@ -6,7 +6,7 @@ Here is an explanation of how triggers work and how to make them.
 
 **Events** are what determines when some code will be executed. *Room change* event, for example, will make the code you write below execute every time any card changes their current room.
  
-Triggers are **absolutely global**. Whatever code you write, it will affect every card. That's why at the start of every trigger you have to narrow down to exactly what you want to affect. Which is why you will often see `If ThisCard == TriggerCard`, for example.
+**Events**, and by extension **triggers**, are **absolutely global**. Whatever code you write, it can affect every card. That's why at the start of every trigger you have to narrow down to exactly what you want to affect. Which is why you will often see `If ThisCard == TriggerCard`, for example.
  
 We make a distinction between **actions** and **expressions**. Actions do something to the game, change it, while expressions return some value. Common expressions that don't take any argument are **ThisCard**, and **TriggerCard**. **ThisCard** refers to the card that the module/trigger was applied to, the carrier of the module, whereas **TriggerCard** refers to the card that made some event fire.
  

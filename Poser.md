@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/JyFDvxh.jpg)
 
-Like the Honey Select/Custom Maid 3D 2 posers, this allows you to freely move the bones of a character (or characters) to make custom poses. [Here](https://imgur.com/a/QW93buB) are some examples of what you can do with the poser. 
+Like the Honey Select/Custom Maid 3D 2 posers, this allows you to freely move the bones of a character (or characters) to make custom poses.
 
 ### Starting the poser
 

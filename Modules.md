@@ -1,6 +1,6 @@
 Modules are bundles of triggers that work as custom character traits. They don't merely modify the game's Ai, they add to it things that were previously not possible. 
 
-![](https://i.imgur.com/gxp3pZU.png)
+![](https://cdn.discordapp.com/attachments/324857527751933953/598294747366555658/unknown.png)
 
 ## Download & Modules list
 

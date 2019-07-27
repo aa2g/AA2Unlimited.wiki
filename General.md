@@ -10,7 +10,7 @@ Make modcards, assign clothes, and make styles.
 
 ## Styles
 
-By making a style you give your card alternate appearance. Your card can switch between these two appearances in-game. For example, Pregnancy module asks you to assign pregnancy clothes with bulged belly on the pregnancy style which the girl would change to when she becomes pregnant.
+By making a style you give your card alternate appearance. Your card can switch between these two appearances in-game. For example, Corruption module allows you to set up two extra styles for the card: `pure` and `corrupted`, and the girl will change her appearance if she gets purified/corrupted enough.
 As to how to add/remove/edit styles, follow this guide: 
 
 ![](https://i.imgur.com/hgc7qyX.jpg)

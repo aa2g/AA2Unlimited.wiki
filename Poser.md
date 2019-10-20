@@ -155,7 +155,6 @@ Frozen Skirt - Useful for posing in skirts. It is a Char Prop, so it goes in \po
 						
 Props and Rooms* (in other words, more props)						
  - [Cool stuff](https://mega.nz/#F!hqYBSYQT!sjzH0HALAJqiU_bpwg8gkQ!k2IikK7B)				
- - [Links for stuff](https://github.com/aa2g/AA2Unlimited/wiki/AAU-resources)				
  - [Toys and stuff](https://mega.nz/#F!5YchBKbS!xS_4loH7bvduzZ8d7ReCsw)		
  - [Merry stuff](https://mega.nz/#F!2NYmURQZ!kaUirfy-eB-w6xlCXTsMtg)				
  - [Stupid stuff**](https://mega.nz/#F!9tYlRbCT!uPzKgAPetJs9nAwfX-m7Eg)				

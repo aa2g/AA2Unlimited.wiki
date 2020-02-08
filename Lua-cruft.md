@@ -337,7 +337,7 @@ class SomeClass {
 	LUA_BINDSTR(strbuf); // binds string/byte buffer, sizeof() again
 
 	// bindarre is for snowflaking array accesses, the format is simply
-	// LUA_BINdARRE(field,.subindex,limit) -> field.subindex[i]
+	// LUA_BINDARRE(field,.subindex,limit) -> field.subindex[i]
 	LUA_BINDARRE(ptrarr,,_self->ptrarrsz);
 	LUA_BINDARRE(matrix, .m, 16 && (_self->matrix != 0));
 	// the middle argument can be used to construct cherrypicks

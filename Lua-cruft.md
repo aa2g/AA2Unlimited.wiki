@@ -328,8 +328,8 @@ class SomeClass {
 	// object value, also adds dump() convenience method.
 	LUA_NAME;
 
-	LUA_BIND(member); // works for atomic types like int, float, byte, boo and pointers
-	LUA_BIND(ptr); // works for atomic types like int, float, byte, boo and pointers
+	LUA_BIND(member); // works for atomic types like int, float, byte, bool and pointers
+	LUA_BIND(ptr); // works for atomic types like int, float, byte, bool and pointers
 
 	LUA_BINDP(emb); // objects which are not pointer must use P suffix
 

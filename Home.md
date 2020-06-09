@@ -105,5 +105,9 @@ If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [set
 
 If you're using the SVII uncensor or no uncensor at all, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **un-check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
 
+### Is there a repack that includes AAUnlimited and all the essential mods?
+
+
+AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the pp2 format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/spreadsheets/d/19W3k7_S-G6sJas7cTaN525l4ZCVCn0g0UxlAxNIl8pc/edit#gid=0).
 
 

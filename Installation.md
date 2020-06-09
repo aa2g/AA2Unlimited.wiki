@@ -18,3 +18,5 @@ Download the latest AAUnlimited and just extract it into your existing AAUnlimit
 - Some scripts don't like your past script settings. Open _savedconfig.lua_ in notepad, and delete line starting with mod= (very long line, hit shift-end)
 - When everything fails, delete old _AAUnlimited_ folder, and place a new version there. There is no need to run the patcher again, as long the folder name is the same.
 
+## AA2Mini
+AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the pp2 format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/spreadsheets/d/19W3k7_S-G6sJas7cTaN525l4ZCVCn0g0UxlAxNIl8pc/edit#gid=0).

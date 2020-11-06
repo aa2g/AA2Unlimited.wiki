@@ -1,5 +1,8 @@
 Here we'll be collecting assets to be used with AAU. If you want to add some  of yours - feel free to post in [/aa2g/](https://boards.4chan.org/vg/aa2g)
 
+## Card Database
+[AA2 on BepisDB](https://db.bepis.io/aa2)
+
 ## Sets
  (prepend `!` to enable, remove it to disable)
 * [Blank clothing screen UI for poser](https://mega.nz/#F!FUVkVACa!8crilnzzgKFHPO7-vRonqA)

@@ -51,11 +51,18 @@ Here you will be able to set various card-specific features. There are tabs.
 ### I'm trying to play this game on Windows 10 and the game crashed on launch! What do?
 Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow [these instructions](https://github.com/aa2g/AA2Unlimited/wiki#further-windows-10-issues-section).
 
+
+### How do I make my game look pretty? It's all jaggy!
+Turn off **blur** in the **Graphics** tab of the AAU launcher, set the **mipmap** setting to Normal or Best and turn on **anti-aliasing** and set it to the highest option.
+
+
 ### I'm getting random crashes!
 Try [disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options) the **overlays** in your launcher's **Graphics** tab and try again. If that doesn't solve your issue, consider switching to a [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) mod build for more stability.
 
+
 ### AAU doesn't work! I get something about vcredist!
-Install Visual C++ Redistributable x86 AND x64. You need both.
+Install Visual C++ Redistributable x86.
+
 
 ### AppLocale doesn't work on Windows 10
 You do not need any applocale programs, as AAUnlimited comes with its own fixlocale script. To enable it, run the game so the AAUnimited launcher shows up, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab and enable the "fixlocale" script. Scripts with check marks next to them are enabled.
@@ -81,10 +88,6 @@ http://www.mediafire.com/folder/vwrmdohus4vhh/Mods
 AAUnlimited has its own subtitle overlay. Turn it on in the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab AND the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab.
 
 
-### How do I make my game look pretty?
-Turn off blur in the AAU launcher, set the mipmap setting to Normal or Best, turn on anti-aliasing, follow the [Visual Tweak Guide](http://pastebin.com/7pzMguDw).
-
-
 ### I wanted to use the hair highlighter/sclera changer to change my default sclera/hair highlight. How do I do that with AAU?
 You don't. Those scripts are deprecated. Use [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) if you want to make changes apply to all characters. 
 
@@ -108,7 +111,7 @@ If you're using the SVII uncensor or no uncensor at all, you have to go into the
 ### Is there a repack that includes AAUnlimited and all the essential mods?
 
 
-AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the pp2 format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/spreadsheets/d/19W3k7_S-G6sJas7cTaN525l4ZCVCn0g0UxlAxNIl8pc/edit#gid=0).
+AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the ppex format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/document/d/e/2PACX-1vS8Ap6CrmSNXRsKG9jsIMqHYuHM3Cfs5qE5nX6iIgfzLlcWnmiwzmOrp27ytEMX03lFNRR7U5UXJalA/pub).
 
 
 ### Further Windows 10 issues section

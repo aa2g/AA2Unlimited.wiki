@@ -37,6 +37,7 @@ Here you will be able to set various card-specific features. There are tabs.
 
 ## Additional Features
 - [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
+- [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called ppx that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster. It's more stable than pp2.
 - [pp2](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called pp2 that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster.
 
 
@@ -71,6 +72,11 @@ The fixlocale script has a settings menu. To open it, click on the fixlocale scr
 ### Where do I get pp2 mods?
 https://mega.nz/#F!F9p0yToK!0chYH6M7J4LSRLzMlVWoYg
 https://tsukiyo.me/AAA/mods/
+
+
+### Where do I get ppex mods?
+http://newfuture.ma.cx/data/AA2MiniPPX.7z
+http://www.mediafire.com/folder/vwrmdohus4vhh/Mods
 
 
 ### How do I get the subtitle overlay to work with AAU?

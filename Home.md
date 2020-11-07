@@ -48,15 +48,8 @@ Here you will be able to set various card-specific features. There are tabs.
 
 # FAQ
 
-### I'm trying to play this game on Windows 10 and I'm getting really low FPS/the game doesn't work! What do?
-These crashes usually happen as soon as you launch the game, but can also occur during gameplay, especially when you open UI elements like the roster. There is no simple fix for it. Try all combinations of [enabling and disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) **win10fix**, **Type 2 Renderer**, **wined3d** (must disable win10fix when you enable wined3d) and **Software Vertex Processing**. For example:
-  - Enable the "win10fix" script in the launcher (scripts tab). Exit out of the game and launcher, and restart. [win10fix standard, no SVP]
-  - If that fails, enable "Software vertex processing" (SVP) in the Graphics tab, and launch the game. [win10fix standard, SVP]
-  - If that fails, disable SVP. Then go into the "win10fix" script settings, and switch to "dgvoodoo2" in the "Select d3d9 variant (needs restart)" drop-down. Restart the launcher and game as above. [win10fix dgvoodoo2, no SVP]
-  - If that fails, enable "Software vertex processing" (SVP) and launch the game. [win10fix dgvoodoo2, SVP]
-  - If that fails, disable SVP, then disable the "win10fix" script and enable "wined3d", and restart the launcher and game. [wined3d, no SVP]
-  - If that fails, enable "Software vertex processing" (SVP) and launch the game. [wined3d, SVP]
-  - If none of those combinations work, you're out of luck. Your best chance is running AA2 in Windows 7 or 8.
+### I'm trying to play this game on Windows 10 and the game crashed on start! What do?
+Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow these instructions.
 
 ### AAU doesn't work! I get something about vcredist!
 Install Visual C++ Redistributable x86 AND x64. You need both.
@@ -113,3 +106,12 @@ If you're using the SVII uncensor or no uncensor at all, you have to go into the
 AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the pp2 format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/spreadsheets/d/19W3k7_S-G6sJas7cTaN525l4ZCVCn0g0UxlAxNIl8pc/edit#gid=0).
 
 
+### I'm trying to play this game on Windows 10 and I'm getting really low FPS/the game doesn't work! What do?
+These crashes usually happen as soon as you launch the game, but can also occur during gameplay, especially when you open UI elements like the roster. There is no simple fix for it. Try all combinations of [enabling and disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) **win10fix**, **Type 2 Renderer**, **wined3d** (must disable win10fix when you enable wined3d) and **Software Vertex Processing**. For example:
+  - Enable the "win10fix" script in the launcher (scripts tab). Exit out of the game and launcher, and restart. [win10fix standard, no SVP]
+  - If that fails, enable "Software vertex processing" (SVP) in the Graphics tab, and launch the game. [win10fix standard, SVP]
+  - If that fails, disable SVP. Then go into the "win10fix" script settings, and switch to "dgvoodoo2" in the "Select d3d9 variant (needs restart)" drop-down. Restart the launcher and game as above. [win10fix dgvoodoo2, no SVP]
+  - If that fails, enable "Software vertex processing" (SVP) and launch the game. [win10fix dgvoodoo2, SVP]
+  - If that fails, disable SVP, then disable the "win10fix" script and enable "wined3d", and restart the launcher and game. [wined3d, no SVP]
+  - If that fails, enable "Software vertex processing" (SVP) and launch the game. [wined3d, SVP]
+  - If none of those combinations work, you're out of luck. Your best chance is running AA2 in Windows 7 or 8.

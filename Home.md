@@ -51,6 +51,9 @@ Here you will be able to set various card-specific features. There are tabs.
 ### I'm trying to play this game on Windows 10 and the game crashed on launch! What do?
 Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow [these instructions](https://github.com/aa2g/AA2Unlimited/wiki#further-windows-10-issues-section).
 
+### I'm getting random crashes!
+Try [disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options) the **overlays** in your launcher's **Graphics** tab and try again. If that doesn't solve your issue, consider switching to a [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) mod build for more stability.
+
 ### AAU doesn't work! I get something about vcredist!
 Install Visual C++ Redistributable x86 AND x64. You need both.
 

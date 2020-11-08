@@ -79,7 +79,7 @@ https://tsukiyo.me/AAA/mods/
 
 
 ### Where do I get ppex mods?
-http://newfuture.ma.cx/data/AA2MiniPPX.7z
+http://tsukiyo.me/AAA/AA2MiniPPX.xml
 
 http://www.mediafire.com/folder/vwrmdohus4vhh/Mods
 

@@ -57,7 +57,7 @@ Turn off **blur** in the **Graphics** tab of the AAU launcher, set the **mipmap*
 
 
 ### I'm getting random crashes!
-Try [disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options) the **overlays** in your launcher's **Graphics** tab, and set the **Screenshot Format** to **bmp** in the **AA2Unlimited** tab and try again. If that doesn't solve your issue, consider switching to a [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) mod build for more stability.
+Try [disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options) the **overlays** in your launcher's **Graphics** tab, and set the **Screenshot Format** to **.BMP** in the **AA2Unlimited** tab and try again. If that doesn't solve your issue, consider switching to a [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) mod build for more stability.
 
 
 ### AAU doesn't work! I get something about vcredist!

@@ -27,4 +27,4 @@ The priority of a file is noted by the numerical prefix to the file as explained
 ## Mod Resources								
 .ppx mod resources								
  - [MediaFire](https://www.mediafire.com/folder/vwrmdohus4vhh/Mods) - The primary ppx mod file resource. Use it in conjunction with the other one.					
- - [Tsukiyome](http://newfuture.ma.cx/data/AA2MiniPPX.7z) - Includes requirements and essential mods.
+ - [Tsukiyome](https://tsukiyo.me/AAA/AA2MiniPPX.xml) - Includes requirements and essential mods.

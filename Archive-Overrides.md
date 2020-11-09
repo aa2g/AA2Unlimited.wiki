@@ -23,7 +23,7 @@ Sets overrides for .pp files. A file within a PP package may be overridden with 
 ## Downloads
  
 - [Hair Textures](https://mega.nz/#F!5tBhjQiB!ltb3ufitvN8D92ig5mDeGg)
-- [AAU Faceparts Pack](https://drive.google.com/open?id=1OJQsoCYbr5uhShpwYlrxf8PSRqSNUw4q)
+- [AAU Faceparts Pack](https://mega.nz/#F!wY5lGASS!W5GcfRIE3boPaxupVl3_FA)
 - [Garterbelt AAU pack](https://mega.nz/#F!kwhBWCwS!HDhWstt4FsLBL6QqOvnHDg)
 - [Futa AAU pack](https://mega.nz/#F!hoQVDJYY!Sl-OnvQrE9Gu5FXqZNm6bA)
 - [AAU Wings kit](https://mega.nz/#F!dZAzkA4K!J1JJOy1i3mOGXG2YFAp2jA)

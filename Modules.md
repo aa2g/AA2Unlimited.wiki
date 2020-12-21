@@ -4,7 +4,7 @@ Modules are bundles of triggers that work as custom character traits. They don't
 
 ## Download & Modules list
 
-Get the latest modules from [here](https://pastebin.com/R4DW0dxw). That link has both a download to all modules, and descriptions of all existing modules.
+Get the latest modules from [here](https://github.com/aa2g/AA2Unlimited/wiki/Module-list). That link has both a download to all modules, and descriptions of all existing modules.
 
 # Modules FAQ
 

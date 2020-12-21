@@ -88,4 +88,4 @@ As to how to add/remove/edit styles, follow [this guide](https://github.com/aa2g
 
 
 ### Do you take commissions?
-- You can commission modules. The price is from $10-$50, depending on the complexity. Email m1ssSunshine@yandex.com or ask in AAU discord. Card-specific traits are also welcome but they won't be included in the Modules pack.
+- You can commission modules. The price will depend on the complexity. Ask about it in the AAU discord.

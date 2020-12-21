@@ -1,23 +1,13 @@
-#####################
- Module descriptions
-#####################
-
-Modules, or AAU traits allow for advanced custom AI behavior for your characters. 
-If something isn't working, update your AAU first before asking. NOTE: It doesn't matter that you think you have latest AAU. Update.
-
-Modules FAQ: https://pastebin.com/mbcsZVGT
-
-Download modules and then put them in your data/override/module folder. Create the folder if you don't have it. Then you can add them to cards in AA2Edit in the AAU modules tab.
-
-Download: https://www.dropbox.com/sh/86wdxunajbjpi13/AAAR8ExVfV1Y3_rDm2gx0gPDa?dl=0
+Modules, or AAU traits allow for advanced custom AI behavior for your characters. If something isn't working, update your AAU first before asking. Download modules and then put them in your data/override/module folder. Create the folder if you don't have it. Then you can add them to cards in AA2Edit in the AAU modules tab. [Download here](https://www.dropbox.com/sh/86wdxunajbjpi13/AAAR8ExVfV1Y3_rDm2gx0gPDa?dl=0)!
 
 In brackets after the module description is specified which characters the module will work on: PC only, NPC only, or both. So if you, for example, play as a card that has NPC Only modules applied to it the modules will do nothing, unless you switch PC or turn on AutoPC. You can still apply modules to any card, it's just that they won't be active unless that card satisfies the conditions in the brackets.
 
 Consider turning on notifications and overlays in AAUnlimited launcher settings. A lot of modules use them.
 
-You can commission modules. The price is from $10-$50, depending on the complexity. Email m1ssSunshine@yandex.com or ask in AAU discord. Card-specific traits are also welcome, so if you are making a girl that can go back in time or something, we can make that actually work.
+You can commission modules. The price will depend on the complexity. Ask about it in the AAU discord.
 
---------------------------------------------------------------------
+# Module list
+
 
 #MeToo - Has a chance to revoke consent during sex. [PC/NPC Module]
 

@@ -103,7 +103,7 @@ Load them via the AAU poser and/or grab the 3D Rooms mod. 3D Rooms replaces chai
 
 
 ### I'm trying to use one of the uncensors and it still has a mosaic on it!
-If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **check **the option labeled "MkIII (chinpo .bmp -> .tga texture)
+If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
 
 
 If you're using the SVII uncensor or no uncensor at all, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **un-check** the option labeled "MkIII (chinpo .bmp -> .tga texture)

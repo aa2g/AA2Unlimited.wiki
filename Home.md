@@ -28,7 +28,7 @@ Here you will be able to set various card-specific features. There are tabs.
 - [Object Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Object-Overrides) - Replaces a mesh inside a .xx file with one previously extracted from another .xx file. Overrides only affect the current card being made.
 - [Body](https://github.com/aa2g/AA2Unlimited/wiki/Body) - Custom outline colors, custom shadow colors, and bone/frame editing.
 - [Body Sliders](https://github.com/aa2g/AA2Unlimited/wiki/Body-Sliders) - Face sliders, Ass sliders, Thighs, Breasts, everything.
-- [Triggers](https://github.com/aa2g/AA2Unlimited/wiki/Triggers) Here is where you create custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the **Modules **section instead.
+- [Triggers](https://github.com/aa2g/AA2Unlimited/wiki/Triggers) Here is where you create custom traits and make changes to the Ai of your character. If you wish to use already existing custom traits, take a look at the **Modules** section instead.
 - [Modules](https://github.com/aa2g/AA2Unlimited/wiki/Modules) - Modules are bundles of triggers that work as custom character traits. They don't merely modify the game's Ai, they add to it things that were previously not possible.
 
 

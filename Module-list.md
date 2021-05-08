@@ -13,9 +13,11 @@ You can commission modules. The price will depend on the complexity. Ask about i
 
 Abstinent - Will not consent to sex until marriage. [NPC Only Module]
 
-Admires fit - Admires stronger characters. [NPC Only Module]
+Admires Fit - Admires stronger characters. [NPC Only Module]
 
-Admires wit - Admires smarter characters. [NPC Only Module]
+Admires Wit - Admires smarter characters. [NPC Only Module]
+
+Adoring - Believes that lovers are supposed to be loved, not liked. [PC/NPC Module]
 
 Affectionate - Displays signs of affection more often. [NPC Only Module]
 
@@ -42,6 +44,8 @@ Auto Poser - Automatically load .pose file in dialogue. To set it up read https:
 Baby Trap - On certain days, this card may try to lure someone she likes into a trap. Only goes for targets she thinks may fall for it. Will get angry if her womb stays empty. [Female NPC Only Module]
 
 Bad Blood - Will be enemies with others who have this module. [PC/NPC Module]
+
+Bad Luck Omen - Being around this card is just generally unlucky. [PC/NPC Module]
 
 Banchou - Can take over their club and turn it into a gang. 
 - Banchou will have significantly increased success chance when interacting with members of his gang. The bonus will depend on his popularity within the gang.
@@ -113,6 +117,8 @@ Boiling Point - Every time this card is forced to have sex it marks their abuser
 
 Bookworm - Will use any possible excuse to get to the library. [NPC Only Module]
 
+Breakup Style - Will use "breakup_style" by default after breaking up with someone once. [PC/NPC Module]
+
 Breast Envy - Envies girls that have larger breasts than her. [NPC Only Module]
 
 Brute - If rape attempts are refused this character can and will fight to force success. [PC/NPC Module]
@@ -130,6 +136,8 @@ Calming - Makes the characters it interacts with relaxed. [PC/NPC Module]
 
 Capricious - Interactions may yield unpredictable results. [PC/NPC Module]
 
+Cat in Heat - Is kinda horny on certain days. [PC/NPC Module]
+
 Cautious - Can't be caught off-guard and slapped. [PC/NPC Module]
 
 Charismatic - You just can't hate them. [PC/NPC Module]
@@ -137,6 +145,8 @@ Charismatic - You just can't hate them. [PC/NPC Module]
 Chaste Cherisher - Likes characters with high virtue. [NPC Only Module]
 
 Cheating - Prone to cheat on the lover.  [NPC Only Module]
+
+Cheating Sheet - Will attempt to cheat on Academic Exam. [PC/NPC Module]
 
 Cherry Hunter - Loves virgins. [NPC Only Module]
 
@@ -147,6 +157,17 @@ Chubby Chaser - Prefers fat characters. [NPC Only Module]
 Clique - Will be friends with others who have this module. [PC/NPC Module]
 
 Clique 2 - Will be friends with others who have this module. Separate group from "Clique" module. [PC/NPC Module]
+
+Club Leader - This card is a club leader of whatever club it is in or someone who is one essentially, even if not on paper. Depending on a club, next bonuses apply to them and their club members whenever this card is present in the club room of their club:
+
+- Track: if a club member runs through a Track Field (comes in the room from the one side and leaves from the other), they train Strength and lose some Stamina;
+- Swimming: successful conversation between club members wearing swimsuit or club outfit at the Pool raise Strength and reduce Stamina;
+- Baseball: successful conversation betweeb club members at Baseball Field makes them feel more Energetic and raises Strength proportionally to their Energetic mood;
+- Ball Games: increased success rate for Headpats and Hugs between club members, on success raises Strength and reduces Stamina;
+- Martial: fights between club members in Dojo don't affect relationship, increase Strength and reduce Stamina;
+- Fine Arts: going to Karaoke from their clubroom increases Intelligence and reduces Stamina if at least one other club member comes with them;
+- Tea Ceremony: being in their clubroom increases Sociability for club members by 1, successful interactions between club members increase Intelligence and reduce Stamina;
+- Other: going to Arcade from their clubroom increases Intelligence and Strength and reduces Stamina if at least one other club member comes with them. [PC/NPC Module]
 
 Club Pride - Cannot be convinced to change clubs. [NPC Only Module]
 
@@ -193,9 +214,13 @@ Delinquent - Has troubles communicating with authority figures. [NPC Only Module
 
 Demanding - Has high expectations of her lover and requires a lot of attention. [PC/NPC Module]
 
+Dense - Confessions seem to fly over their ears. Asking them out might require a certain persistence as well... [PC/NPC Module]
+
 Dependable - Will not turn their back on those who ask for help. [PC/NPC Module]
 
 Depression - This card has a crippling depression, which can be further affected in both ways. There are 3 stages with 3 corresponding styles: 'notdepressed', 'depressed', 'reallydepressed'. Level of depression affects the mood of a character, interaction rates, chance to skip school and stats. [PC/NPC Module]
+
+Despises Midgets - Refuses to acknowledge the existence of short characters. [NPC Only Module]
 
 Detective - When murder happens the Detective gains the ability to find the Murderer
 - next day after murder happens during the homeroom Detective receives a notification asking to find the Murderer
@@ -220,6 +245,8 @@ Discreet - Would rather have sex without people watching. [NPC Only Module]
 
 Dislikes Overly Competent - Doesn't like people who are too competent in something. [NPC Only Module]
 
+Dislikes Simpletons - Not interested in people who aren't especially smart. [PC/NPC Module]
+
 Diva - Starts off with an already good impression from the class. [PC/NPC Module]
 
 Dominant - Prefers rough sex. [NPC Only Module]
@@ -229,6 +256,8 @@ Dominatrix - Makes their masochist or femdom loving lovers exploitable. Is somet
 Drama Queen - Tends to overreact and create drama in relationship if there's none. [NPC Only Module]
 
 Dreadful - This character emits dreadful aura. People will not try to screw them or their lover, but will be more willing to fight with them. Also less likely to successfully engage in small talk. [PC/NPC Module]
+
+Drunk - Will drink durning evening periods if they go to the restaurant, which will make them horny and more responsive. [NPC Only Module]
 
 Embittered - Unsuccessful relationship with someone may make them feel embittered towards people of the same gender as whom they broke up with. [PC/NPC Module]
 
@@ -267,6 +296,8 @@ Forceful - Will attempt to force those who refuse to have sex with them. [NPC On
 Forgetful - Might forget that some some interactions happened between periods.  Occasionally one-sidedly forgets the lover status [PC/NPC Module]
 
 Forgiving - Is more likely to accept apologies. [NPC Only Module]
+
+Futa Freak - Prefers females with peepees. [PC/NPC Module]
 
 Futanari - Designates the character as a Futanari. If Futa is the one to initiate sex, she will be the dominant one in the H scene. Futa will always be dominant in H scenes if she is fucking girls. Also makes Futanari characters compatible with vanilla pregnancy and Pregnancy module. [PC/NPC Module]
 
@@ -366,6 +397,8 @@ Hunter-Zombie - Hates zombies [PC/NPC Module]
 
 Impatient - Progressively lose virtue if they love someone, but don't have any lovers. [PC/NPC Module]
 
+Inattentive - Can't focus on one conversation topic for long. [PC/NPC Module]
+
 Incest Fetish - Acts more affectionate with family members. Recognizes family by last name. [NPC Only Module]
 
 Indifferent - Has no interest in relationships. [NPC Only Module]
@@ -461,6 +494,8 @@ Moody - Has sudden and unpredictable changes of mood. [PC/NPC Module]
 
 Murderous - Not against killing people a lot. [NPC Only Module]
 
+Musclehead - Likes exercising too much. [NPC Only Module]
+
 Must Protecc - When card is getting abused in any way, every person in the same room with the moderate sympathy for this card will attempt to come to the rescue. [PC/NPC Module]
 
 Naive - Believes that everyone is a nice person at heart. [PC/NPC Module]
@@ -522,6 +557,10 @@ Natural Enemy-Zombie - Strong match up against zombies [PC/NPC Module]
 Naughty - Is more susceptible to lewd actions when they are aroused.[PC/NPC Module]
 
 Neck Biter - Bites the neck of the consenting victim during a kiss, sucking their blood and strength. [PC/NPC Module]
+
+Nine Lives - Instead of dying this card will switch to another style. Name the styles "Life1", "Life2" etc, up until the number you want. [PC/NPC Module]
+
+No Bullshit - Will kill those who pretend to be deaf. [NPC Only Module]
 
 Not For Lewding - Cannot consent to sex. [PC/NPC Module]
 
@@ -796,6 +835,8 @@ Slayer-Vampire - Knows how to kill vampires [PC/NPC Module]
 
 Slayer-Zombie - Knows how to kill zombies [PC/NPC Module]
 
+Sleepyhead - Changes to the "Morning" style on weekday mornings. Changes back on successful headpat. [PC/NPC Module]
+
 Slim Striker - Prefers thin characters. [NPC Only Module]
 
 Snobbish - Doesn't like hanging out with unpopular people very much, and most definitely won't date those. [NPC Only Module]
@@ -805,6 +846,10 @@ Stalker - Prone to follow people. Might approach you if they follow you into an 
 Star-struck - Admires characters more popular than them. [NPC Only Module]
 
 Sticky Cum - When this card fucks someone and cums on their body or in their mouth, the cum will remain on until they go wash it off in the bathroom. [PC/NPC Module]
+
+Stubborn - Might need to be told "no" at least twice for them to understand. [NPC Only Module]
+
+Studious - Likes studying too much. [NPC Only Module]
 
 Succubus - Becomes stronger through sexual intercourse, draining her prey and taking their strength. [PC/NPC Module]
 
@@ -843,11 +888,15 @@ Totally Random - When added to the class this character will be given...
 - Up to three new random traits and sexual preferences.
 [PC/NPC Module]
 
+Trend Follower - Can't help but get their predisposition towards someone get affected by the general opinion towards the person in quesiton, unless they have some sort of strong opinion already. [NPC Only Module]
+
 Truancy - This card may choose to skip school for the entire day. [NPC Only Module]
 
 Tutor - Helps others with academic pursuits. [PC/NPC Module]
 
 Ugly - Interactions of this card have their success percentage cut in half. [PC/NPC Module]
+
+Unchivalrous - Does not take the refusal of their advances very well. [NPC Only Module]
 
 Uncredible - People just don't trust their opinion, you know? [PC/NPC Module]
 

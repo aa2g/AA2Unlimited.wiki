@@ -13,6 +13,8 @@ You can commission modules. The price will depend on the complexity. Ask about i
 
 Abstinent - Will not consent to sex until marriage. [NPC Only Module]
 
+Admires Dum - Likes characters that are dumber than them. [PC/NPC Module]
+
 Admires Fit - Admires stronger characters. [NPC Only Module]
 
 Admires Wit - Admires smarter characters. [NPC Only Module]
@@ -30,6 +32,8 @@ Aimless - Will neglect studying, doing exercise and club activities. [NPC Only M
 Ambusher - When aroused, Ambusher will roam secluded places, waiting for weaker characters to come. They will be taken away from public's eye and raped. If difference in strength isn't too great, Ambusher will just attempt to rape the victim. [NPC Only Module]
 
 Angry Sex - Has sex with people they hate. [NPC Only Module]
+
+Apathetic - Will not feel anything towards anyone.[PC/NPC Module]
 
 Armed - Will win in a deadly confrontation. [PC/NPC Module]
 
@@ -62,6 +66,8 @@ Battle Tactics - Applies additional post-fight effects depending on the stance:
 - All-Out - Uses pure willpower to overcome the adversary. Every loss makes them stronger until they break;
 - One Blow - on victory cripples the opponent. The damage becomes permanent if not healed soon;
 - Exotic - so stylish that everyone around them gets horny if they win. [PC/NPC Module]
+
+Begone Thot - Will get violent with anyone trying to get all close and personal with them without them approving. [NPC Only Module]
 
 Bias-Abomination - More responsive towards abominations [PC/NPC Module]
 
@@ -112,6 +118,8 @@ Bias-Vampire - More responsive towards vampires [PC/NPC Module]
 Bias-Zombie - More responsive towards zombies [PC/NPC Module]
 
 Blackmailer - If this card is in possession of someone's personal sexual item they can blackmail them, making the victim card exploitable, but only for the Blackmailer since they have their item. An item is considered personal if it contains the full name of who it belongs to, example being "Makise Kurisu's nude photo", or "MakiseKurisu's nude photo". [PC/NPC Module]
+
+Body Conscious - Doesn't like being seen naked. [NPC Only Module]
 
 Boiling Point - Every time this card is forced to have sex it marks their abuser and has an incremental chance to snap and murder one of them or someone else they probably don't like. [NPC Only Module]
 
@@ -237,6 +245,8 @@ Detective - When murder happens the Detective gains the ability to find the Murd
 - if Detective wins or the Murderer confesses the case is closed. Jailers will confine the Murderer
 - if Detective falsely accuses somebody they will always fight back and if Detective wins the case is closed with failure and Detective loses his Detective trait. If Detective loses the case is closed.
 
+Devoted Spouse - Becomes loyal after marriage. [NPC Only Module]
+
 Dicktator - When this card forces others, they have a chance to either get this card's sexual preference or lose one if this card doesn't have it. [PC/NPC Module]
 
 Dirty - Doesn't clean her mouth after swallowing, or decals from her body. Will walk around covered in semen for a period. [NPC Only Module]
@@ -261,7 +271,7 @@ Drunk - Will drink durning evening periods if they go to the restaurant, which w
 
 Embittered - Unsuccessful relationship with someone may make them feel embittered towards people of the same gender as whom they broke up with. [PC/NPC Module]
 
-Emphatic - Is susceptible to the mood of those they talk to. Will assimilate traits, values and behavior of their lover. [PC/NPC Module]
+Empathic - Is susceptible to the mood of those they talk to. Will assimilate traits, values and behavior of their lover. [PC/NPC Module]
 
 Entitled - Feels entitled to your crotch, might get physical if their advances are refused. [NPC Only Module]
 
@@ -282,6 +292,8 @@ Family Guy 2 - Will not fall in love with family members. Recognizes family by f
 Fashionable - Changes to a random style between ones named StyleFirst to StyleLast once every day. [PC/NPC Module]
 
 Fickle - When this card gets a new lover, they will try to breakup with all of their other lovers. [NPC Only Module]
+
+Final Solution - Will do everything to be together forever with a person they love, even if they get rejected. [NPC Only Module]
 
 Flaming Head - Headpats will burn clothes off and send you running to the infirmary. [PC/NPC Module]
 
@@ -333,6 +345,8 @@ Headpat slut - Card is more susceptible to receiving headpats. [NPC only]
 Henshin - Allow PC to change style during exploration mode to "henshinStyle" by pressing 'q' key. The low poly model won't be changed until entered change room. [PC Only Module]
 
 Hesitant - Might change their mind about what they were about to. [NPC Only Module]
+
+Hidden Camera - All their personal items (that contain their full name in it) have a hidden camera attached to it which this card will use for goals beyond any real importance. [PC/NPC Module]
 
 Hoe Hopper - Likes characters with lower virtue. [NPC Only Module]
 
@@ -431,6 +445,8 @@ Kidnapper - In case their sexual advances are refused, and the card that refused
 -Kidnapper could also be PC. To trigger the module tell an exploitable character that you wish to get closer to their lover, and specify a room where you want them to wait for you via "Come here" action. They will bring their lover and an h scene will start once all three of you are in the same room. [PC/NPC Module]
 
 Killer - Allows the player to kill NPCs. To trigger it apologize to someone and then immediately talk "nevermind" to them. [PC Only Module]
+
+Killjoy - Really doesn't like happy people. [NPC Only Module]
 
 Kink Suit - If it is told to "put this on" this card will change into "kinksuit" style. [PC/NPC Module]
 
@@ -855,6 +871,8 @@ Succubus - Becomes stronger through sexual intercourse, draining her prey and ta
 
 Sugar Lips - Card is more susceptible to receiving kisses. [NPC Only Module]
 
+Sugar Rush - All sleepy and useless until they eat something, and after that they are not that sleepy and useless (for a while). [PC/NPC Module]
+
 Summoner - Knows how summon and control a demon. Excerpt from their notebook:
 "If you wish to summon a demon you will need a suitable body to serve as its material form and a strong emotional bond to serve as its bindings. A life of your loved one would be perfect for this task. Be careful not to use weak bonds as this can lead to summoning an unbound demon and can cause disaster in your life and everyone around you. At least a week of time together should be sufficient.
 Once you've decided on the sacrifice you have to prepare them. Ask the loved one if they still love you. Tell them to put on the magical trinket. It will weaken their body and will and strengthen your bond.
@@ -905,6 +923,8 @@ Unlovable - Might make a good friend, but nothing more than that. [PC/NPC Module
 Values Perfect Measurements - Prefers normal figure characters. [NPC Only Module]
 
 Vengeful - Will try to avenge if someone they care about is killed. [NPC Only Module]
+
+Vigilante - Will try to stop people with murderous intentions whenever they see them. [NPC Only Module]
 
 Virtuous - Refuses to date people who aren't as serious about relationships as them. [NPC Only Module]
 

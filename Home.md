@@ -108,10 +108,15 @@ If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [set
 
 If you're using the SVII uncensor or no uncensor at all, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **un-check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
 
+
 ### Is there a repack that includes AAUnlimited and all the essential mods?
 
 
-AA2Mini is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the ppex format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/document/d/e/2PACX-1vS8Ap6CrmSNXRsKG9jsIMqHYuHM3Cfs5qE5nX6iIgfzLlcWnmiwzmOrp27ytEMX03lFNRR7U5UXJalA/pub).
+AA2MiniPPX is a repack of AA2 that includes AAUnlimited, and it is highly recommended that you use it. Your game will be more stable, it will run faster, and it is much more compact, it's only 3gb and it doesn't require installation. All important mods for it are available in the ppx format and are also just drag and drop, they don't require AA2Install/Wizzard. Read more information on that [here](https://docs.google.com/document/d/e/2PACX-1vS8Ap6CrmSNXRsKG9jsIMqHYuHM3Cfs5qE5nX6iIgfzLlcWnmiwzmOrp27ytEMX03lFNRR7U5UXJalA/pub).
+
+
+### Help! How do I run AA2MiniPPX on linux?
+Manually install net desktop runtime provided in the extra folder, use winetricks to install vcrun 2015, and install alsa and openal plugins from package manager. Create a prefix with winecfg and then run WINEPREFIX=/your/aa2/prefix winetricks -q dotnetcoredesktop3 vcrun2015 dxvk. Set a shortcut or use something like lutris so it runs AA2 from that prefix
 
 
 ### Further Windows 10 issues section

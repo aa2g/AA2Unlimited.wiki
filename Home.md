@@ -116,7 +116,9 @@ AA2MiniPPX is a repack of AA2 that includes AAUnlimited, and it is highly recomm
 
 
 ### Help! How do I run AA2MiniPPX on linux?
-Manually install net desktop runtime provided in the extra folder, use winetricks to install vcrun 2015, and install alsa and openal plugins from package manager. Create a prefix with winecfg and then run WINEPREFIX=/your/aa2/prefix winetricks -q dotnetcoredesktop3 vcrun2015 dxvk. Set a shortcut or use something like lutris so it runs AA2 from that prefix
+Manually install net desktop runtime provided in the extra folder, use winetricks to install vcrun 2015, and install alsa and openal plugins from package manager. Create a prefix with winecfg and then run WINEPREFIX=/your/aa2/prefix winetricks -q dotnetcoredesktop3 vcrun2015 dxvk. Set a shortcut or use something like lutris so it runs AA2 from that prefix.
+
+If that doesn't work, try [this guide.](https://github.com/aa2g/AA2Unlimited/wiki/AA2MiniPPX-Wine-Minimal-Instructions-(Based-on-Ubuntu-20.04)). 
 
 
 ### Further Windows 10 issues section

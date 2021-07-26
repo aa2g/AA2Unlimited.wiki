@@ -16,7 +16,7 @@ If already have AAUnlimited installed, you don't have to install AAUnlimited aga
 Download the latest AAUnlimited and just extract it into your existing AAUnlimited folder. Override all conflicts. Do not patch the exes again. Do NOT run `install.bat` again.
 
 ### Usual gotchas when updating:
-- Some scripts don't like your past script settings. Open `savedconfig.lua` in notepad, and delete line starting with mod= (very long line, hit shift-end to jump at the end of it)
+- Some scripts don't like your past script settings. Open `savedconfig.lua` in notepad, and delete line starting with mod= (very long line, hit `end` to jump at the end of it)
 - When everything fails, delete old `AAUnlimited` folder, and place a new version there. There is no need to run the patcher again, as long the folder name is the same. You might want to preserve your `AAUnlimited\poser` folder since that's where the poses and props are stored and the `forcedconfig.lua` if you're using AA2Mini/AA2MiniPPX.
 
 ## AA2MiniPPX

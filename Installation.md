@@ -13,7 +13,7 @@ If already have AAUnlimited installed, you don't have to install AAUnlimited aga
 5. You can now play the game. ~~You don't have to run AAUnlimitedExe or AAFace or a Locale Emulator anymore.~~ Simple as that
 
 ## Updating
-Download the latest AAUnlimited and just extract it into your existing AAUnlimited folder. Override all conflicts. Do not patch the exes again. Do NOT run install.bat again.
+Download the latest AAUnlimited and just extract it into your existing AAUnlimited folder. Override all conflicts. Do not patch the exes again. Do NOT run `install.bat` again.
 
 ### Usual gotchas when updating:
 - Some scripts don't like your past script settings. Open `savedconfig.lua` in notepad, and delete line starting with mod= (very long line, hit shift-end to jump at the end of it)

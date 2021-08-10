@@ -13,7 +13,12 @@ Sets overrides for .pp files. A file within a PP package may be overridden with 
 
 
 ## Notes
-- This is where you make slime girls, or permanent futanari girls, give your card a one-of-a-kind head, apply a gradient hair texture, etc.					
+- This is where you make slime girls, or permanent futanari girls, give your card a one-of-a-kind head, apply a gradient hair texture, etc.
+- Most files follow specific naming conventions
+  * hairpieces are all named as `AS00_XX_YYY_ZZ`, where
+    * XX  is hair type(20 - front, 21 - side, 22 - back, 23 - extension)
+    * YYY is hair slot (0-255)
+    * ZZ is flip (0-255)
 - If you write in the "Replace with" field, be sure to get the path right. The Browse button is a surer bet.
 - You can remove an unwanted override rule by selecting it and pressing `Delete` key					
 - After making your override rules, reload the model (by pressing the height button for example) to see the changes that you made.					

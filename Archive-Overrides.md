@@ -32,6 +32,7 @@ Sets overrides for .pp files. A file within a PP package may be overridden with 
 - [Garterbelt AAU pack](https://mega.nz/#F!kwhBWCwS!HDhWstt4FsLBL6QqOvnHDg)
 - [Futa AAU pack](https://mega.nz/#F!hoQVDJYY!Sl-OnvQrE9Gu5FXqZNm6bA)
 - [AAU Wings kit](https://mega.nz/#F!dZAzkA4K!J1JJOy1i3mOGXG2YFAp2jA)
+- [Tans](https://mega.nz/#F!gxJRHZCB!3M0Bvx8g2eDoBWueCA2Y4A)
 
 				
 								

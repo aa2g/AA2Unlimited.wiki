@@ -9,23 +9,32 @@ You can commission modules. The price will depend on the complexity. Ask about i
 # Module list
 
 
-#MeToo - Has a chance to revoke consent during sex. [PC/NPC Module]
+## #MeToo
+ - Has a chance to revoke consent during sex. [PC/NPC Module]
 
-Abstinent - Will not consent to sex until marriage. [NPC Only Module]
+## Abstinent
+ - Will not consent to sex until marriage. [NPC Only Module]
 
-Admires Dum - Likes characters that are dumber than them. [PC/NPC Module]
+## Admires Dum
+ - Likes characters that are dumber than them. [PC/NPC Module]
 
-Admires Fit - Admires stronger characters. [NPC Only Module]
+## Admires Fit
+ - Admires stronger characters. [NPC Only Module]
 
-Admires Wit - Admires smarter characters. [NPC Only Module]
+## Admires Wit
+ - Admires smarter characters. [NPC Only Module]
 
-Adoring - Believes that lovers are supposed to be loved, not liked. [PC/NPC Module]
+## Adoring
+ - Believes that lovers are supposed to be loved, not liked. [PC/NPC Module]
 
-Affectionate - Displays signs of affection more often. [NPC Only Module]
+## Affectionate
+ - Displays signs of affection more often. [NPC Only Module]
 
-Agitating - Causes characters who interact with them to become angry. [PC/NPC Module]
+## Agitating
+ - Causes characters who interact with them to become angry. [PC/NPC Module]
 
-Agreeable - Has opinions that are easy to agree with. [PC/NPC Module]
+## Agreeable
+ - Has opinions that are easy to agree with. [PC/NPC Module]
 
 Aimless - Will neglect studying, doing exercise and club activities. [NPC Only Module]
 
@@ -51,21 +60,23 @@ Bad Blood - Will be enemies with others who have this module. [PC/NPC Module]
 
 Bad Luck Omen - Being around this card is just generally unlucky. [PC/NPC Module]
 
-Banchou - Can take over their club and turn it into a gang. 
-- Banchou will have significantly increased success chance when interacting with members of his gang. The bonus will depend on his popularity within the gang.
-- The members of his gang will not attempt to slap/murder/insult the leader, and they will not see it as cheating if he sleeps around. 
-- In the case that the Banchou is an NPC, he will send out his gang members to do his murders for him. 
-- In the case that the Banchou is PC, he may give someone the "kiss of death", which will mark him as an enemy of the gang. One of the gang members will then murder him. To do the kiss of death, talk "insult" to the target, and then immediately talk "kiss" to them.
-- In the case that the Banchou is PC, he may order his gang members to do things to other characters. For example if you wish to order them to rape someone, tell the gang member to get along with the character you wish for him to rape and then immediately talk to them again and pick the "Force" action. The combo here is to first tell him to get along with someone, and then tell him which action to do to them.
-- Members of gangs will have increased success chance when interacting with members of the same gang, as well as gain additional love/like points. The bonuses depend on their popularity within the gang. Members of gangs will have decreased success chance when interacting with characters who are not in their gang. In case leaders of two gangs are on bad terms, the members of their gangs will be hostile.
-- Members of gangs will not enter relationships, or consent to sex with anyone who is not a member of their gang.
-- To invite people into your gang, ask them to join your club. This will only work if they have high love or like towards you. NPC Banchous will do this by themselves. You can tell apart the members of your gang by the fact that they will be your club members. Only your gang members will be in your club.
-- To kick someone out of your gang, talk "insult" to them, followed by "Go Away". If you as PC are in an NPC's gang, talk "insult" to the Banchou and then tell him to go away if you wish to quit the gang. NPC leaders will automatically kick out gang members they dislike, and gang members will automatically leave gangs that don't treat them well. [PC/NPC Module]
+## Banchou
+ - Can take over their club and turn it into a gang. 
+   - Banchou will have significantly increased success chance when interacting with members of his gang. The bonus will depend on his popularity within the gang.
+   - The members of his gang will not attempt to slap/murder/insult the leader, and they will not see it as cheating if he sleeps around. 
+   - In the case that the Banchou is an NPC, he will send out his gang members to do his murders for him. 
+   - In the case that the Banchou is PC, he may give someone the "kiss of death", which will mark him as an enemy of the gang. One of the gang members will then murder him. To do the kiss of death, talk "insult" to the target, and then immediately talk "kiss" to them.
+   - In the case that the Banchou is PC, he may order his gang members to do things to other characters. For example if you wish to order them to rape someone, tell the gang member to get along with the character you wish for him to rape and then immediately talk to them again and pick the "Force" action. The combo here is to first tell him to get along with someone, and then tell him which action to do to them.
+   - Members of gangs will have increased success chance when interacting with members of the same gang, as well as gain additional love/like points. The bonuses depend on their popularity within the gang. Members of gangs will have decreased success chance when interacting with characters who are not in their gang. In case leaders of two gangs are on bad terms, the members of their gangs will be hostile.
+   - Members of gangs will not enter relationships, or consent to sex with anyone who is not a member of their gang.
+   - To invite people into your gang, ask them to join your club. This will only work if they have high love or like towards you. NPC Banchous will do this by themselves. You can tell apart the members of your gang by the fact that they will be your club members. Only your gang members will be in your club.
+   - To kick someone out of your gang, talk "insult" to them, followed by "Go Away". If you as PC are in an NPC's gang, talk "insult" to the Banchou and then tell him to go away if you wish to quit the gang. NPC leaders will automatically kick out gang members they dislike, and gang members will automatically leave gangs that don't treat them well. [PC/NPC Module]
 
-Battle Tactics - Applies additional post-fight effects depending on the stance:
-- All-Out - Uses pure willpower to overcome the adversary. Every loss makes them stronger until they break;
-- One Blow - on victory cripples the opponent. The damage becomes permanent if not healed soon;
-- Exotic - so stylish that everyone around them gets horny if they win. [PC/NPC Module]
+## Battle Tactics
+ - Applies additional post-fight effects depending on the stance:
+   - All-Out - Uses pure willpower to overcome the adversary. Every loss makes them stronger until they break;
+   - One Blow - on victory cripples the opponent. The damage becomes permanent if not healed soon;
+   - Exotic - so stylish that everyone around them gets horny if they win. [PC/NPC Module]
 
 Begone Thot - Will get violent with anyone trying to get all close and personal with them without them approving. [NPC Only Module]
 
@@ -324,16 +335,18 @@ Gossiper - Will spread bad rumors about their lover if they get jealous. [NPC On
 
 Gullible - Doesn't suspect invitations to dark places. [NPC Only Module]
 
-H Auto Poser - Allows you to add up to 20 variations to any h position. A variation is randomly picked among existing ones (original h position can still be loaded).
-1) To use it first set log priority in AUU launcher to "info" and switch to the "console" tab to see the messages that it will give you.
-2) Apply this module to the card that you want to have a pose automatically loaded
-3) Start h, and switch to a position you want to add a variation to
-4) Use the poser to make a pose (duh!)
-5) Take a look at the console, the console will tell you how to save the pose, under what name and in which directory. Manually create the directory that it tells you to create. There's a "triggers" folder inside your poses folder. It's probably going to ask you to create a folder inside that with the full name of your character. If your character uses special characters (japanese included) you'll have to manually edit the triggers and set a "nickname" for your character. If no special characters are used in the name, then ignore this.
-6) Save the pose with the name that the console tells you to.
+## H Auto Poser
+ - Allows you to add up to 20 variations to any h position. A variation is randomly picked among existing ones (original h position can still be loaded).
+1. To use it first set log priority in AUU launcher to "info" and switch to the "console" tab to see the messages that it will give you.
+1. Apply this module to the card that you want to have a pose automatically loaded
+1. Start h, and switch to a position you want to add a variation to
+1. Use the poser to make a pose (duh!)
+1. Take a look at the console, the console will tell you how to save the pose, under what name and in which directory. Manually create the directory that it tells you to create. There's a "triggers" folder inside your poses folder. It's probably going to ask you to create a folder inside that with the full name of your character. If your character uses special characters (japanese included) you'll have to manually edit the triggers and set a "nickname" for your character. If no special characters are used in the name, then ignore this.
+1. Save the pose with the name that the console tells you to.
 Next time that h position is loaded, your character will have a chance of automatically loading your pose as a variation to that position. [PC/NPC Module]
 
-H Style - Switches to style "hstyle" when H starts. [PC/NPC Module]
+## H Style
+ - Switches to style "hstyle" when H starts. [PC/NPC Module]
 
 Hates Slander - Doesn't like malicious gossip and people engaging in it. [NPC Only Module]
 

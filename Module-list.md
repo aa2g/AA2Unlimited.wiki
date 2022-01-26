@@ -380,11 +380,11 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Family Guy 2 
 - Will not fall in love with family members. Recognizes family by first name (western order of naming). [PC/NPC Module]
 
-## Fashionable - 
-Changes to a random style between ones named StyleFirst to StyleLast once every day. [PC/NPC Module]
+## Fashionable
+- Changes to a random style between ones named StyleFirst to StyleLast once every day. [PC/NPC Module]
 
-## Fickle - 
-When this card gets a new lover, they will try to breakup with all of their other lovers. [NPC Only Module]
+## Fickle
+- When this card gets a new lover, they will try to breakup with all of their other lovers. [NPC Only Module]
 
 ## Final Solution 
 - Will do everything to be together forever with a person they love, even if they get rejected. [NPC Only Module]

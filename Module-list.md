@@ -434,7 +434,7 @@ The winner of the gamble will be able to perform 1 sexual action with the wagere
 
 ## H Auto Poser
  - Allows you to add up to 20 variations to any h position. A variation is randomly picked among existing ones (original h position can still be loaded).
-1. To use it first set log priority in AUU launcher to "info" and switch to the "console" tab to see the messages that it will give you.
+1. To use it first set log priority in AAU launcher to "info" and switch to the "console" tab to see the messages that it will give you.
 1. Apply this module to the card that you want to have a pose automatically loaded
 1. Start h, and switch to a position you want to add a variation to
 1. Use the poser to make a pose (duh!)

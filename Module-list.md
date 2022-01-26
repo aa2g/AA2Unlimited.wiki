@@ -1212,12 +1212,17 @@ _At home concentrate on the demon you would want to summon and if they answer yo
 ## Whimsical 
 - Changes sexual preferences, virtue and orientation with each action. [PC/NPC Module]
 
-## White Knight - Fights to protect people who ask for their help or people that they witnessed being raped. If someone asks for protection White Knight will try to fight their abuser. Winning that fight will discourage future rape attempts for a time. If the player is a victim of rape, they can also ask for White Knight's help by spreading bad rumors about their abuser to the White Knight. [PC/NPC Module]
+## White Knight 
+- Fights to protect people who ask for their help or people that they witnessed being raped. If someone asks for protection White Knight will try to fight their abuser. Winning that fight will discourage future rape attempts for a time. If the player is a victim of rape, they can also ask for White Knight's help by spreading bad rumors about their abuser to the White Knight. [PC/NPC Module]
 
-Wimp - Cannot refuse lewd or romantic actions if being asked by someone they like. [PC/NPC Module]
+## Wimp 
+- Cannot refuse lewd or romantic actions if being asked by someone they like. [PC/NPC Module]
 
-Yandere Type A - Will kill their lover if they catch them cheating. [NPC Only Module]
+## Yandere Type A 
+- Will kill their lover if they catch them cheating. [NPC Only Module]
 
-Yandere Type B - Will kill the one their lover cheats with if they catch them cheating. [NPC Only Module]
+## Yandere Type B 
+- Will kill the one their lover cheats with if they catch them cheating. [NPC Only Module]
 
-Yandere Type C - There is a chance they will kill people their lover doesn't like. [NPC Only Module]
+## Yandere Type C 
+- There is a chance they will kill people their lover doesn't like. [NPC Only Module]

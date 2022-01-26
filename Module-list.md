@@ -6,8 +6,6 @@ Consider turning on notifications and overlays in AAUnlimited launcher settings.
 
 You can commission modules. The price will depend on the complexity. Ask about it in the AAU discord.
 
-# Module list
-
 
 ## #MeToo
  - Has a chance to revoke consent during sex. [PC/NPC Module]

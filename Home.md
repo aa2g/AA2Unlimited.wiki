@@ -8,10 +8,10 @@
 AAUnlimited's UI is divided into three main sections. [The launcher options](https://github.com/aa2g/AA2Unlimited/wiki#launcher-options), the [AAUnlimited Maker Window](https://github.com/aa2g/AA2Unlimited/wiki#aaunlimited-maker-window), and the [Poser](https://github.com/aa2g/AA2Unlimited/wiki#poser). Through this you can enable or disable various AAUnlimited features.
 
 
-### Launcher Options 
+### Launcher Tabs
 
 - [Graphics](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#graphics) - Set various graphics settings
-- [Settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) - Enable/disable many AAU Features
+- [AA2Unlimited](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) - Enable/disable many AAU Features
 - [Scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) - Configure even more additional options.
 
 
@@ -37,19 +37,19 @@ Here you will be able to set various card-specific features. There are tabs.
 
 ## Additional Features
 - [H-Ai](https://github.com/aa2g/AA2Unlimited/wiki/H-Ai) - The NPC's Ai controls the sex scene
-- [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) - A new file type called ppx that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster. It's more stable than pp2.
-- [pp2](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called pp2 that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster.
+- [PPeX](https://github.com/aa2g/AA2Unlimited/wiki/PPeX) - A new file type called ppx that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster. It's more memory efficient and stable than pp2.
+- [pp2](https://github.com/aa2g/AA2Unlimited/wiki/pp2s) - A new file type called pp2 that the game still reads, but that takes up **90% less storage space** than the vanilla .pp files. Makes the game run faster. Deprecated.
 
 
 - [H-Positions](https://github.com/aa2g/AA2Unlimited/wiki/H-Positions) - Enables you to have as many sex positions as you can fit on your screen.
 - [Shadow Sets](https://github.com/aa2g/AA2Unlimited/wiki/Shadow-Sets) - Shadow sets allow you to override any component in a .pp file in real-time with any same-named component.
-- [POV Mode](https://github.com/aa2g/AA2Unlimited/wiki/POV-Mode) - For the VR enthusiast.
+- [POV Mode](https://github.com/aa2g/AA2Unlimited/wiki/POV-Mode) - For the first person perspective enjoyers.
 - [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) - They seek out texture files that are part of xx files already and replace them by filename. 
 
 # FAQ
 
 ### I'm trying to play this game on Windows 10 and the game crashed on launch! What do?
-Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow [these instructions](https://github.com/aa2g/AA2Unlimited/wiki#further-windows-10-issues-section).
+Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** or **dgvoodoo2** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow [these instructions](https://github.com/aa2g/AA2Unlimited/wiki#further-windows-10-issues-section).
 
 
 ### How do I make my game look pretty? It's all jaggy!
@@ -61,15 +61,14 @@ Try [disabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options) the 
 
 
 ### AAU doesn't work! I get something about vcredist!
-Install Visual C++ Redistributable x86.
+Install Visual C++ Redistributable x86. AA2MiniPPX has it included in the `extra` folder.
 
 
 ### AppLocale doesn't work on Windows 10
-You do not need any applocale programs, as AAUnlimited comes with its own fixlocale script. To enable it, run the game so the AAUnimited launcher shows up, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab and enable the "fixlocale" script. Scripts with check marks next to them are enabled.
-
+You do not need any applocale programs, as AAUnlimited comes with its own fixlocale script. To enable it, run the game normally so the AAUnimited launcher shows up, go to the [scripts](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) tab and enable the "fixlocale" script.
 
 ### I did the above and I'm getting weird things in the Maker, "/u" and "/v" during dialogue in Play ...
-The fixlocale script has a settings menu. To open it, click on the fixlocale script entry (DO NOT DISABLE IT), and click "Settings". Set "Force jp system langid" to "Always" and click OK. Then launch the game and you'll be set.
+The fixlocale script has a settings menu. To open it, click on the fixlocale script entry, and click "Settings". Set "Force jp system langid" to "Always" and click OK. Then launch the game and you'll be set. Depending on your setup you might want to check the other options - one of them is bound to work.
 
 
 ### Where do I get pp2 mods?
@@ -89,7 +88,7 @@ AAUnlimited has its own subtitle overlay. Turn it on in the [scripts](https://gi
 
 
 ### I wanted to use the hair highlighter/sclera changer to change my default sclera/hair highlight. How do I do that with AAU?
-You don't. Those scripts are deprecated. Use [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) if you want to make changes apply to all characters. 
+You don't. Those scripts are deprecated. Use [Global Overrides](https://github.com/aa2g/AA2Unlimited/wiki/Global-Overrides) if you want to make such broad changes. 
 
 
 ### Is there gay sex? Futas? Traps?
@@ -99,14 +98,13 @@ If you want to make a futa, there's an [AAU pack](https://github.com/aa2g/AA2Unl
 
 
 ### How do I get to the classroom/beach/bathhouse/etc...?
-Load them via the AAU poser and/or grab the 3D Rooms mod. 3D Rooms replaces chairs, tables, and assorted generic backgrounds with 3D environments when you initiate an H-scene and/or enter dialogue in an area. If you use More Cumming Positions with this mod, don't forget to grab the patch. There are two, one for unlocked and one for normal. Use only one at a time. 
+Load them via the AAU poser and/or grab the `3D Rooms` mod. `3D Rooms` replaces chairs, tables, and assorted generic backgrounds with 3D environments when you initiate an H-scene and/or enter dialogue in an area. If you use More Cumming Positions(MCP) or the Japanese version(JMCP) with this mod, don't forget to use the patch. There are two, one for unlocked and one for normal. Use only one at a time. 
 
 
 ### I'm trying to use one of the uncensors and it still has a mosaic on it!
-If you're using the MkIII, EX2 or EX-S II uncensor, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
+If you're using the CIV, MkIII, EX2 or EX-S II uncensor, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
 
-
-If you're using the SVII uncensor or no uncensor at all, you have to go into the [settings](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#settings--toggles) tab of the AAU launcher and **un-check** the option labeled "MkIII (chinpo .bmp -> .tga texture)
+If you're using the SVII uncensor or no uncensor at all, you'll need that same checkbox disabled.
 
 
 ### Is there a repack that includes AAUnlimited and all the essential mods?

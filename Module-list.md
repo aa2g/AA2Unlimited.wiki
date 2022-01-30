@@ -441,11 +441,20 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Forgiving 
 - Is more likely to accept apologies. [NPC Only Module]
 
+## Fresh Laundry
+- Once the character gets home they reset their style to the default style. [PC/NPC Module]
+
+## Friendly Pat
+- Headpats are not perceived as flirting, but as friendly action. [PC/NPC Module]
+
 ## Futa Freak 
 - Prefers females with peepees. [PC/NPC Module]
 
 ## Futanari 
 - Designates the character as a Futanari. If Futa is the one to initiate sex, she will be the dominant one in the H scene. Futa will always be dominant in H scenes if she is fucking girls. Also makes Futanari characters compatible with vanilla pregnancy and Pregnancy module. [PC/NPC Module]
+
+## G Spot
+Massaging this card makes them slightly more aroused. Massage is perceived as flirting. [PC/NPC Module
 
 ## Gambler 
 - Allows you to gamble with another card, by placing your lovers on the line. To initiate, taunt the other target by encouraging them to study/train/club, then ask to get along with their lover. If they accept, they will choose one of your lovers as a wager. Once you accept, the gamble is now official, and the results will be out at the next academic/fitness/club test.
@@ -453,6 +462,9 @@ The winner of the gamble will be able to perform 1 sexual action with the wagere
 
 ## Get On My Level 
 - Won't have sex with anyone who didn't outdo them on sports exams or won the fight with them. [NPC Only Module]
+
+## Gospel of Friendship
+- Good rumours are more effective coming from them. [PC/NPC Module]
 
 ## Gossip Lover 
 - Is more likely to agree with rumors, whether good or bad. [NPC Only Module]
@@ -574,6 +586,9 @@ Full description https://pastebin.com/kakZNY4W
 ## Incest Fetish 
 - Acts more affectionate with family members. Recognizes family by last name. [NPC Only Module]
 
+## Incest Fetish 2
+- Acts more affectionate with family members. Recognizes family by first name (western order of naming). [NPC Only Module]
+
 ## Indifferent 
 - Has no interest in relationships. [NPC Only Module]
 
@@ -585,6 +600,9 @@ Full description https://pastebin.com/kakZNY4W
 
 ## Insecure 
 - Becomes exploitable when they find themselves too weak, can be reversed by gaining back enough strength. [PC/NPC Module]
+
+## Intimately Assertive
+- Occasionally asserts their dominance in private rooms instead. [NPC Only Module]
 
 ## Introvert 
 - Only approaches people close to them. [NPC Only Module]
@@ -634,6 +652,9 @@ Full description https://pastebin.com/kakZNY4W
 ## Knockup Chance 
 - Changes impregnation to a chance based system. Every risky cumshot has a certain chance to get this card pregnant. Pregnancy reveal is on monday as usual. [NPC Module]
 
+## Likes Quiet Places
+- Feels more comfortable in quiter places (such as Behind Dojo, Rooftop, Infirmary, Outside Councel Room and Back Street). [PC/NPC Module]
+
 ## Loathsome 
 - Starts off with a bad impression from the rest of the class. [NPC/PC Module]
 
@@ -676,6 +697,9 @@ Marriage module removes the upper limit of maximum amount of love points. Points
    - All-Out: will have a higher chance of winning a fight if stronger than opponent;
    - One Blow: has a chance to instantly win the fight that scales with strength;
    - Exotic: may get either higher or lower chance to win the fight (lower chance has lower chance). [PC/NPC Module]
+
+## Martial Loser
+- Bad at fighting. [PC/NPC Module]
 
 ## Mary 
 - Always regains virginity. [PC/NPC Module]
@@ -860,6 +884,9 @@ Marriage module removes the upper limit of maximum amount of love points. Points
 ## Paranoid 
 - Will hide in the stall if they think they might get hurt. [NPC Only Module]
 
+## Peacemaker
+- Will try to reconcile characters with cold attitude towards each other. [NPC Only Module]
+
 ## Perfectly Average 
 - Stats will gravitate towards the class average. [PC/NPC Module]
 
@@ -1019,6 +1046,10 @@ Marriage module removes the upper limit of maximum amount of love points. Points
 ## Respects Moderacy 
 - Likes characters with normal virtue. [NPC Only Module]
 
+## Rival
+- This module makes this card dislike all their rivals from the first time you add them to the class. To specify the rivals you can edit the "rival" global variable. Should look something like this: Rival = "Lastname Firstname, First Last,  Nickname  "
+[PC/NPC Module]
+
 ## Routine Fashion 
 - Every day changes their into the next style between RFStyleFirst and RFStyleLast. Compatible with Sunday Fashion [PC/NPC Module]
 
@@ -1044,6 +1075,9 @@ Marriage module removes the upper limit of maximum amount of love points. Points
 ## Serial Killer 
 - Tries to kill someone with specific attribute they probably don't like every night. [NPC Only Module]
 
+## Serial Smoocher
+- Tends to go around kissing people without their consent. [NPC Only Module]
+
 ## Sex Addict 
 - Loses virtue each day of not having sex. Reverts once satisfied. [PC/NPC Module]
 
@@ -1055,6 +1089,9 @@ Marriage module removes the upper limit of maximum amount of love points. Points
 
 ## Shaming 
 - Will attempt to strip the opponent when they fight or rape. If successful, they will be naked until they reach the changing room and change their clothes. Amount of clothes stolen/undone depends on the outcome of the fight and strength difference.[PC/NPC Module]
+
+## Significant Other
+- This module makes this card start consider all their significant others as lovers from the first time you add them to the class. Does not affect their relationship points. To specify the SOs you can edit the "significant_other" global variable. Should look something like this: significant_other = "Lastname Firstname, First Last,  Nickname  " [PC/NPC Module]
 
 ## Skinwalker 
 - In Navajo culture, a skin-walker (yee naaldlooshii) is a type of harmful witch who has the ability to turn into, possess, or disguise themselves. [NPC Only Module]
@@ -1115,6 +1152,12 @@ Marriage module removes the upper limit of maximum amount of love points. Points
 ## Snobbish 
 - Doesn't like hanging out with unpopular people very much, and most definitely won't date those. [NPC Only Module]
 
+## Sport Style
+- Changes to "SportStyle" when doing sports. [PC/NPC Module]
+
+## Stage Fright
+- Performs worse during exams. [PC/NPC Module]
+
 ## Stalker 
 - Prone to follow people. Might approach you if they follow you into an empty room. [NPC Only Module]
 
@@ -1165,6 +1208,9 @@ _At home concentrate on the demon you would want to summon and if they answer yo
 ## Swift Hands 
 - Depending on strength, the player might undress the target with gropes. [PC Only Module]
 
+## Swimsuit Style
+- Changes to "SwimsuitStyle" when doing swimming. [PC/NPC Module]
+
 ## Teacher Thirsty 
 - Likes teachers. [NPC Only Module]
 
@@ -1208,6 +1254,15 @@ _At home concentrate on the demon you would want to summon and if they answer yo
 ## Uncredible 
 - People just don't trust their opinion, you know? [PC/NPC Module]
 
+## Under Pressure Perfomance
+- Performs better than usual during exams. [PC/NPC Module]
+
+## Undying
+- Does not die. [PC/NPC Module]
+
+## Unlikely Confidence
+- Can avoid being forced with a chance based on the stats difference. [PC/NPC Module]
+
 ## Unlovable 
 - Might make a good friend, but nothing more than that. [PC/NPC Module]
 
@@ -1237,6 +1292,10 @@ _At home concentrate on the demon you would want to summon and if they answer yo
 
 ## Wary 
 - Can sense when something is off about a person and will act more wary with them. [NPC Only Module]
+
+## Weight Issues
+- Character has weight gain issues and their appearance noticeably changes with their weight. Healthy lifestyle requires one meal during lunch and one meal in the evening. Eating less would lose weight, while eating more will gain it. Exercise helps to offset some extra meals.
+Depending on weight the style would shift from Weight_-100 to Weight_100 with any amount of granularity. Style switch happens in the morning. [PC/NPC Module]
 
 ## Whimsical 
 - Changes sexual preferences, virtue and orientation with each action. [PC/NPC Module]

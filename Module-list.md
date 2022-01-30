@@ -13,6 +13,12 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Abstinent
  - Will not consent to sex until marriage. [NPC Only Module]
 
+## Accommodating
+ - Lets the NPC take charge during sex if they had asked for it. [PC Only Module]
+
+## Adaptive
+ - Depending on their compatibility, gradually copies new H Preferences from their lovers. [PC/NPC Module]
+
 ## Admires Dum
  - Likes characters that are dumber than them. [PC/NPC Module]
 
@@ -201,6 +207,9 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Cherry Hunter
  - Loves virgins. [NPC Only Module]
 
+## Childhood Friend
+ - This module makes this card become friendly with all their childhood friends from the first time you add them to the class. To specify the childhood friends you can edit the "childhood_friend" global variable. Should look something like this: childhood_friend = "Lastname Firstname, First Last,  Nickname  " [PC/NPC Module]
+
 ## Christian
  - Will not allow vaginal sex before marriage. [NPC Only Module]
 
@@ -224,11 +233,20 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Club Pride
  - Cannot be convinced to change clubs. [NPC Only Module]
 
+## Club Style
+ - Changes to "ClubStyle" when doing club activities. [PC/NPC Module]
+
 ## Coach
  - Helps others with athletic training. [PC/NPC Module]
 
+## Cold Groin 
+ - Won't agree to have sex unless in the mood. [NPC Only Module]
+
 ## Compensated Dating
  - Will hang around the train station in the evening, asking random people if they want to have *fun* by asking to go to karaoke with them. You can also ask them yourself by asking to go to karaoke in the evening. [PC/NPC Module]
+
+## Complaint 
+ - Will likely comply with forceful actions that is not H. [PC/NPC Module]
 
 ## Conflicted
  - May occasionally flip their answers [PC/NPC Module]
@@ -280,6 +298,9 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Decoy Damsel
  - Will exploit White Knight's eagerness to help to get a person they like least in trouble. [NPC Only Module]
 
+## Degenerate
+ - Likes handholding. [PC/NPC Module]
+
 ## Delinquent
  - Has troubles communicating with authority figures. [NPC Only Module]
 
@@ -291,6 +312,9 @@ You can commission modules. The price will depend on the complexity. Ask about i
 
 ## Dependable
  - Will not turn their back on those who ask for help. [PC/NPC Module]
+
+## Depressing Dreams
+ - Suffers from depressing dreams if the card falls asleep during the first break period. [NPC Only Module]
 
 ## Depression
  - This card has a crippling depression, which can be further affected in both ways. There are 3 stages with 3 corresponding styles: 'notdepressed', 'depressed', 'reallydepressed'. Level of depression affects the mood of a character, interaction rates, chance to skip school and stats. [PC/NPC Module]
@@ -350,11 +374,18 @@ You can commission modules. The price will depend on the complexity. Ask about i
 ## Drunk 
 - Will drink durning evening periods if they go to the restaurant, which will make them horny and more responsive. [NPC Only Module]
 
+## Easy Victim
+ - More susceptible to be a target of rape by scheming types and types with rapist modules. [PC/NPC module]
+
 ## Embittered 
 - Unsuccessful relationship with someone may make them feel embittered towards people of the same gender as whom they broke up with. [PC/NPC Module]
 
 ## Empathic 
 - Is susceptible to the mood of those they talk to. Will assimilate traits, values and behavior of their lover. [PC/NPC Module]
+
+## Enemy
+- This module makes this card hate all their enemies from the first time you add them to the class. To specify the enemies you can edit the "enemy" global variable. Should look something like this: enemy = "Lastname Firstname, First Last,  Nickname  "
+[PC/NPC Module]
 
 ## Entitled 
 - Feels entitled to your crotch, might get physical if their advances are refused. [NPC Only Module]

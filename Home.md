@@ -128,3 +128,9 @@ If you're still crashing on launch even after enabling windows 10 fix, try all c
   - If that fails, disable SVP, then disable the "win10fix" script and enable "wined3d", and restart the launcher and game. [wined3d, no SVP]
   - If that fails, enable "Software vertex processing" (SVP) and launch the game. [wined3d, SVP]
   - If none of those combinations work, you're very very unlucky. Your best chance is running AA2 in Windows 7 or 8.
+
+### Support the community
+If you wish to support us or other AA2 content creators, check out these patreons:
+- [AAUnlimited Patreon](https://www.patreon.com/AAUnlimited)
+- [Tot's mods](https://www.patreon.com/Totmod)
+- [C4's personalities](https://www.patreon.com/C4personalities)

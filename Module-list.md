@@ -1258,7 +1258,7 @@ _At home concentrate on the demon you would want to summon and if they answer yo
 - Performs better than usual during exams. [PC/NPC Module]
 
 ## Undying
-- Does not die. [PC/NPC Module]
+- Does not die. [NPC Only Module]
 
 ## Unlikely Confidence
 - Can avoid being forced with a chance based on the stats difference. [PC/NPC Module]

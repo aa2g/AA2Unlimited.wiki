@@ -48,6 +48,10 @@ Here you will be able to set various card-specific features. There are tabs.
 
 # FAQ
 
+### The game fails to launch on Windows 11 and an error "[ERROR] Failed to connect .\pipe\PPEX" appears
+If the game hangs on launcher and you did not neglect to install **windowsdesktop-runtime-3.1.9-win-x64.exe**, make sure Windows 11 is set to use _"Windows Console Host"_ as the terminal application in security settings.
+Security settings in Windows 11 can be accessed by pressing **winkey+R**, and running **ms-settings:developers** or through the normal windows settings panel.
+
 ### I'm trying to play this game on Windows 10 and the game crashed on launch! What do?
 Try [enabling](https://github.com/aa2g/AA2Unlimited/wiki/Launcher-Options#scripts) the **win10fix** script in your launcher and try again. If that fails, reopen the scripts tab in the launcher, select **win10fix** and click **Settings**. A drop down menu will open asking you to select a d3d9 variant. Pick **dxvk** or **dgvoodoo2** and click ok. Restart the game and try again. If you're still having issues starting the game or have low (1-2 fps) in high poly, follow [these instructions](https://github.com/aa2g/AA2Unlimited/wiki#further-windows-10-issues-section).
 
